@@ -6,8 +6,32 @@
   <atom:link href="https://llulllab.com/ai-robotics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Research and policy news on artificial intelligence and robotics, updated three times a day from the public feeds of research laboratories, universities and EU institutions, with a daily selection of new research papers. Each item has a short summary and a link to the source. AI-generated summaries.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
+  <item>
+    <title>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</title>
+    <link>https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</link>
+    <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Microsoft says its researchers and collaborators have 175 papers accepted at NeurIPS 2026, seven of them chosen for oral presentation. The company describes the work as addressing how AI systems perceive and reason and how their performance can be assessed reliably, spanning both foundational and applied research. AI-generated summary. Source: Microsoft Research.</description>
+  </item>
+  <item>
+    <title>Additional privacy information for Australian users</title>
+    <link>https://openai.com/policies/au-privacy-information</link>
+    <guid isPermaLink="true">https://openai.com/policies/au-privacy-information</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI has published additional privacy information aimed at its users in Australia. The company describes what personal information its computer programs may draw on in order to manage user accounts and to personalise the services it offers to people in that country. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>A Unified Framework for Probability Estimation of Data-Dependent Events</title>
+    <link>https://machinelearning.apple.com/research/unified-framework-probability-estimation</link>
+    <guid isPermaLink="true">https://machinelearning.apple.com/research/unified-framework-probability-estimation</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>The work addresses estimating how much probability an unknown distribution D places on an event that a known function G derives from a sample S of n independent draws, using only G and S with no further samples. The authors say this setup covers missing mass, adaptive data analysis and post-selection inference targets, and predictor test error examined by Gastpar et al. (2024a,b). AI-generated summary. Source: Apple Machine Learning Research.</description>
+  </item>
   <item>
     <title>Shoring up the AutomationBench benchmark</title>
     <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
@@ -463,30 +487,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>University of Cambridge astronomers report testing a previous Nature claim that a faint direct wave in a LIGO black hole merger signal carries the frequency of the event horizon. Using computer simulations of mergers and statistical techniques they built, the team suggests the signal is genuine but does not come from the event horizon. AI-generated summary. Source: University of Cambridge.</description>
-  </item>
-  <item>
-    <title>A breast-cancer model sheds light on the role of hormones</title>
-    <link>https://actu.epfl.ch/news/a-breast-cancer-model-sheds-light-on-the-role-of-h</link>
-    <guid isPermaLink="true">https://actu.epfl.ch/news/a-breast-cancer-model-sheds-light-on-the-role-of-h</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>EPFL scientists led by Cathrin Brisken describe a model in which human breast cells are implanted into the milk ducts of mice to observe their response to hormones. The team says the approach permits in vivo study of natural and artificial hormones and some drugs in relation to breast cancer risk, which lab methods cannot examine. AI-generated summary. Source: EPFL.</description>
-  </item>
-  <item>
-    <title>Making 3D nanostack transistors the future of chip scaling</title>
-    <link>https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling?utm_medium=rss&amp;utm_source=rss</link>
-    <guid isPermaLink="true">https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling?utm_medium=rss&amp;utm_source=rss</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>IBM Research describes a nanostack transistor architecture in which chips are built upward in stacked layers rather than spread outward across a surface. The company says that it and its strategic partners are using this design to get around the limits of Moore's law for future generations of silicon. AI-generated summary. Source: IBM Research.</description>
-  </item>
-  <item>
-    <title>How icephobic surface coatings keep machines running</title>
-    <link>https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running?utm_medium=rss&amp;utm_source=rss</link>
-    <guid isPermaLink="true">https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running?utm_medium=rss&amp;utm_source=rss</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>IBM Research describes materials designed to protect surfaces and machines from ice buildup. According to IBM, these icephobic coatings now perform better and last longer than earlier versions, and the company says this makes new applications possible for keeping equipment in operation. AI-generated summary. Source: IBM Research.</description>
   </item>
 </channel>
 </rss>
