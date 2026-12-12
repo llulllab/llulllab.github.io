@@ -9,6 +9,14 @@
   <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>10 years: From a landmark paper to one million AI eye screenings</title>
+    <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
+    <guid isPermaLink="true">https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Google Research describes a ten year path running from an early research paper to one million eye screenings carried out with AI. The post is filed under its health and bioscience work, and its title is the only detail given about how the screenings were deployed or evaluated. AI-generated summary. Source: Google Research.</description>
+  </item>
+  <item>
     <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
     <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
@@ -47,6 +55,86 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>Microsoft says its researchers and collaborators have 175 papers accepted at NeurIPS 2026, seven of them chosen for oral presentation. The company describes the work as addressing how AI systems perceive and reason and how their performance can be assessed reliably, spanning both foundational and applied research. AI-generated summary. Source: Microsoft Research.</description>
+  </item>
+  <item>
+    <title>Honoring human rights defenders</title>
+    <link>https://openai.com/index/honoring-human-rights-defenders</link>
+    <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Marking Human Rights Day, OpenAI says it is sharing resources for human rights defenders who rely on AI tools. The company describes guidance on how to protect their accounts, how to manage their data and how to report concerns they encounter. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning</title>
+    <link>https://arxiv.org/abs/2612.16706</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16706</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present ALTER, in which LoRA fine-tuning learns a new manipulation task and a language-model agent then writes a gradient-free program editing weights so the update activates only on new-task inputs. On LIBERO-PRO tasks with a VLA policy, they report forgetting of old skills is cut by 88 to 94 percent. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models</title>
+    <link>https://arxiv.org/abs/2612.16238</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16238</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors study reward models that rank polished but incorrect responses above correct ones, and propose two post-hoc fixes: weight-space task arithmetic and a style-regularized linear probe on frozen features. Across four reward models, they report improved ranking under style-correctness conflicts with broader performance largely preserved. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</title>
+    <link>https://arxiv.org/abs/2612.17072</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.17072</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce OpenSauce, a framework where coding agents distill debugging experience into platform-agnostic task skills that other agents adapt to new robots through platform-specific interfaces. They report large gains in transfer success across simulation and real robots, with lower adaptation cost than VLA and world action model baselines. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>What to Follow in In-Context Imitation Learning</title>
+    <link>https://arxiv.org/abs/2612.16879</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16879</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce OPTIC, a benchmark separating whether in-context imitation policies follow the demonstrated object or the demonstrated position. Testing six policies, they report a strong preference for position that stems from training pairs sharing both cues, and that changing the pairs shifts this behavior. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding</title>
+    <link>https://arxiv.org/abs/2612.16946</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16946</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors train a policy that adjusts the stiffness and damping of a three-degree-of-freedom spine within each stride of a bounding quadruped, leaving the gait and leg control unchanged. They report faster bounding than with the best fixed gains in simulation and on hardware, with the spine kept stiff near touchdown. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Do LLMs Notice Implausible Tabular Values During Prediction?</title>
+    <link>https://arxiv.org/abs/2612.17152</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.17152</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build a perturbation framework to test whether language models notice implausible values in clinical tabular inputs, measuring flagging, ignoring, and silent prediction shifts. Across three tasks and eight models, they report that models rarely flag such values and often change predictions without mentioning them. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Real-Time VLAs with World Model Foresight</title>
+    <link>https://arxiv.org/abs/2612.17132</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.17132</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose WM4VLA, which uses a horizon-conditioned world model to forecast the observation at execution time so that a VLA plans its next action chunk from that forecast rather than a stale frame. They report reducing world-model latency to tens of milliseconds and outperforming asynchronous VLA baselines in simulation and conveyor picking. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video</title>
+    <link>https://arxiv.org/abs/2612.16265</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16265</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose having an LLM watch a brief demonstration video and produce a compact differentiable equation-based robot model, whose constants are fitted from a few trajectories before controllers are trained inside it. On 6 tasks with a simulated Go2 quadruped and Panda arm, they report median scores of 0.80-1.00 using 3.0k-37.5k target steps, versus 88M-610M steps for model-free learning in true physics. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</title>
+    <link>https://arxiv.org/abs/2612.16477</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16477</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The paper argues that pre-tool gates in agent harnesses are fallible software and models their behavior when no verdict is issued, using a two-dimensional failure semantics that separates enforcement from liveness. Across 1,498 deduplicated runs on six primary and two held-out harnesses, the authors report the model matched observed behavior and identical guards shifted attack success by 50-62.5 pp across 16 paired tasks. AI-generated summary. Source: arXiv.</description>
   </item>
   <item>
     <title>Additional privacy information for Australian users</title>
@@ -399,94 +487,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>MIT and Google Quantum AI announce that a Google quantum computing system will be installed at the planned MIT Quantum Systems Laboratory, which is due to open in 2028. The institutions say it will give researchers from MIT and other eligible institutions dedicated on-site access, and that it will be the first such installation by the company in a university lab. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>Designing deep-learning models that require less memory and power when deployed</title>
-    <link>https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Researchers at MIT and other organisations describe a training method that moves the behaviour of one deep-learning architecture into another design better suited to deployment, and they say it keeps the original model's performance. The original network acts as a guide, for example to replace a transformer's internals with a simpler network, which the team suggests could suit low-power devices such as ingestible health monitors. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
-    <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
-    <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Google Research describes a flood forecasting pilot carried out together with the World Meteorological Organization. As the title indicates, the project applies global forecasting models to individual local rivers. The company files the post under its climate and sustainability work. AI-generated summary. Source: Google Research.</description>
-  </item>
-  <item>
-    <title>Scaling a coordinated response to critical vulnerabilities</title>
-    <link>https://openai.com/index/vulnerability-response-with-ai</link>
-    <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI describes how it relies on its Codex system to coordinate its handling of critical software vulnerabilities. According to the post, the company applies the tool to evaluate risks across its software products and to check its defenses before fixes for the flaws are released. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Remembering Paul Horn, who helped shape modern computing</title>
-    <link>https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&amp;utm_source=rss</link>
-    <guid isPermaLink="true">https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&amp;utm_source=rss</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>IBM Research pays tribute to Paul Horn, its former director, who has died at the age of 80. The company says he supported advances in semiconductors, supercomputing and AI, and that he reshaped the way findings from the laboratory were turned into products. AI-generated summary. Source: IBM Research.</description>
-  </item>
-  <item>
-    <title>Pigeons warn each other of danger with a glance</title>
-    <link>https://www.mpg.de/27119558/pigeons-warn-each-other-of-danger-with-a-glance</link>
-    <guid isPermaLink="true">https://www.mpg.de/27119558/pigeons-warn-each-other-of-danger-with-a-glance</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>A study reported by the Max Planck Society finds that pigeons can follow the gaze of a flockmate looking at a predator and so locate the threat themselves. The work concerns how visual attention cues spread among members of a flock. AI-generated summary. Source: Max Planck Society.</description>
-  </item>
-  <item>
-    <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-    <link>https://allenai.org/blog/specter3</link>
-    <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>The Allen Institute for AI announces SPECTER3, a family of openly released embedding models built for scientific papers and patents. Alongside the models it releases SPECTER-Bench, which the institute describes as a resource for training and evaluating systems that search scientific literature and retrieve patents. AI-generated summary. Source: Allen Institute for AI.</description>
-  </item>
-  <item>
-    <title>KeyholeBench: Reducing Evaluation Awareness with Least Privilege</title>
-    <link>https://arxiv.org/abs/2612.13308</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.13308</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose KeyholeBench, which tests whether denying agents access to evaluation cues through least-privilege permissions reduces evaluation awareness in AWS scenarios. Across seven frontier models, they report that visible cues sharply raised verbalized awareness, and that blocking those cues with IAM permissions served as a lightweight complement to building realistic environments. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Open-ended and auditable chemical discovery with AI agents</title>
-    <link>https://arxiv.org/abs/2612.13505</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.13505</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present SpecDeck, an agentic framework in which agents interpret analytical chemistry measurements and record traceable claims in linked reports. Using 593 unpublished raw measurements, they report accurate NMR structure elucidation, a proposed 50-compound reaction network with 9 compounds confirmed, and a revised taxane structure pointing to an enzymatic C-7 hydroxylation. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>What Do Continual World Action Models Actually Forget?</title>
-    <link>https://arxiv.org/abs/2612.13298</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.13298</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors study continual learning in world action models and find that native action outputs degrade far more than actions decoded from imagined futures. They attribute this gap to broken readout access rather than lost knowledge, and they introduce SPARK variants that, without stored demonstrations, they report achieve much higher retention across LIBERO suites. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>AI4Sci-Bench: End-To-End Science Tasks for AI Agents</title>
-    <link>https://arxiv.org/abs/2612.13502</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.13502</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce AI4Sci-Bench, a set of 100 end-to-end research analysis tasks contributed by scientific groups, with verifiers that rerun agent code against sealed references. They report that the best of seven frontier models passes about a quarter of single attempts, and that models fail mainly at scientific reasoning rather than at data processing. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews</title>
-    <link>https://arxiv.org/abs/2612.12911</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.12911</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose Embodied Veto, a training-free wrapper that previews a frozen VLA policy's predicted end-effector trajectory against obstacles and switches to a safer subtask when collision cost is high. On three simulated benchmarks, they report higher collision-free success than blind switching and than large vision-language planners. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
