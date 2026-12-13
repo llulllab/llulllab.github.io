@@ -57,6 +57,78 @@
     <description>Microsoft says its researchers and collaborators have 175 papers accepted at NeurIPS 2026, seven of them chosen for oral presentation. The company describes the work as addressing how AI systems perceive and reason and how their performance can be assessed reliably, spanning both foundational and applied research. AI-generated summary. Source: Microsoft Research.</description>
   </item>
   <item>
+    <title>Live Imitation: Robot Learning in Minutes</title>
+    <link>https://arxiv.org/abs/2612.16126</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16126</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose live imitation, which runs gradient updates while human interventions are being collected and deploys the newest weights at every policy query, beginning from a randomly initialized policy. Across nine real bimanual tasks, they report 88 to 100% success on seven tasks within 17 to 40 minutes of robot power-on. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Under Insufficient Evidence, Decision Models Become Confidently Wrong, and a Decision Sink Fixes It</title>
+    <link>https://arxiv.org/abs/2612.16699</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16699</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors find that foundational decision models become confidently wrong when the context cannot answer the question, and they attribute this to the softmax over answer options. They add an evidence-independent decision sink option and report that confidently wrong answers fall from 33-39% to 2-4%, with accuracy on sufficient context staying within 1%. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Visual State-Attention Stagnation for Detecting and Escaping VLA Failures</title>
+    <link>https://arxiv.org/abs/2612.16143</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16143</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors observe that vision-language-action policies caught in failure loops show little change in visual state and action-related attention. They build a training-free detector on this signal, plus an amplification method to escape such loops, and report gains over existing detectors and higher task success across four policies and on a real robot. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning</title>
+    <link>https://arxiv.org/abs/2612.17241</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.17241</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors release FM-Pochi-32B, a 32B model whose weights, training data, code and intermediate checkpoints are all public, built to study how mathematical reasoning emerges. They report a human-graded score of 21 of 42 on IMO 2026 problems, with weights released before the exam, and 28 of 42 on IMO 2025. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance</title>
+    <link>https://arxiv.org/abs/2612.16841</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16841</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors train residual PPO policies for exoskeleton assistance using reward surrogates for spinal joint moment, muscle activity, discomfort and preference, with training taking under five hours on a CPU. They report reduced simulated spinal loads and, in 12 participants, lower erector spinae activity during 15 kg lifts compared with a baseline controller. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Reflexshield: force-estimated action blending for compliant humanoid control</title>
+    <link>https://arxiv.org/abs/2612.16264</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16264</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Taking inspiration from the human withdrawal reflex, the authors add a learned safety layer to a frozen humanoid locomotion policy. The layer estimates interaction forces from proprioception and blends nominal actions toward relaxed targets for each joint. Simulation and hardware tests show lower-body softening, recovery after release, and directional arm yielding. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Reliability Must Be A Protocol-Level Requirement of the Agentic Web</title>
+    <link>https://arxiv.org/abs/2612.16953</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16953</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors argue that stateless agent protocols such as MCP cannot stop agents from committing to answers built on corrupted tool outputs. They implement a session-layer proof of concept, ACP. Under injected semantic noise on four benchmarks, they report that ACP produced no false commitments, while MCP had rates between 0.27 and 1.00. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters</title>
+    <link>https://arxiv.org/abs/2612.16120</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16120</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build an LLM agent that carries out systematic reviews of epidemiological parameters end to end, starting from a Boolean query and ending at pooled estimates. On 22 published COVID-19 and mpox reviews, they report completion within hours and estimates close to the published values, such as 0.19 days error for COVID-19 serial interval. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies</title>
+    <link>https://arxiv.org/abs/2612.16912</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.16912</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose CodeScaff, which treats programs written by coding agents as temporary scaffolds for training reinforcement learning teachers, whose demonstrations and corrections then train a visuomotor student. They report teacher success of 95.9% versus 21.9% for the original programs across ten simulated tasks, plus zero-shot deployment on a mobile bimanual robot where corrections beat behavior cloning on six real tasks. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>Honoring human rights defenders</title>
     <link>https://openai.com/index/honoring-human-rights-defenders</link>
     <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
@@ -415,78 +487,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors re-test 50 published findings about large language models on 20 models released over roughly two years, measuring how much of each original effect remains. They report that 44% of findings expired and 34% weakened, with reasoning results fading while findings on sycophancy and self-preference tended to persist. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models</title>
-    <link>https://arxiv.org/abs/2612.15069</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.15069</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>Through controlled experiments varying action representation and the role of video, the authors derive a recipe for pretraining world action models solely on egocentric human footage. Scaling to 17.5k hours and comparing with 8.3k hours of robot data, they report the human-only pretraining recovers about 90% of the gain that robot pretraining yields. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Cooperation Bench: Tools Are Easy, People Are Hard</title>
-    <link>https://arxiv.org/abs/2612.15271</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.15271</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce Cooperation Bench, where agents take over an absent employee's accounts in a simulated company and must ask, wait for, and inform live simulated colleagues across 287 tools. Evaluating twenty-two models, they report the best reliably solves only 38.7% of tasks, with failure to ask being the most frequent error. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>PRESAGE: Predictive RErouting for Safe Action GEneration</title>
-    <link>https://arxiv.org/abs/2612.14886</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.14886</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>PRESAGE is a training-free safety add-on that uses one control barrier function to steer a whole robot arm and its held object around unseen or moving obstacles under a frozen generative policy. The authors report that, with a moving human arm in pick-and-place, it raised Diffusion Policy's collision-free success from 20.5% to 61.5%, while baselines stayed at or below 32.7%. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Data centers can produce pollution that is detectable from space, MIT study finds</title>
-    <link>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>MIT aerospace engineers report in PNAS that they used satellite observations to estimate nitrogen oxide emissions around the SpaceX Colossus 2 data center in Memphis, Tennessee, which has mainly run on temporary gas turbines. Analysing data from August 2025 to August 2026, they say average NOx concentrations in the region rose sharply once the facility began operating. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
-    <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-    <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Mazda and OpenAI describe a joint exploration of AI agents for automotive engineering under the name Astra. The companies say the agents run simulations to test crash components and refine aerodynamics, and that the work is meant to inform future research. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>An AI sensor can tell from thin air when someone is taking an antidepressant</title>
-    <link>https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Researchers at MIT's CSAIL report in Nature Biomedical Engineering that an AI model can identify antidepressant use by analyzing a person's nighttime breathing, captured by a bedroom wireless sensor requiring no contact. The work targets a gap where roughly half of patients with major depression stop following their prescription within six months, raising relapse risk that self-reporting often misses. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>A better way to identify unknown molecules</title>
-    <link>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Researchers at MIT and collaborating institutions report a deep learning model that simulates how molecules fragment during tandem mass spectrometry, using built-in physical and chemical knowledge to rank candidate structures for unknown compounds. They say it placed the correct molecule among its top ten guesses with up to 92 percent accuracy, and they describe case studies on depression biomarkers and a pesticide breakdown product. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>AI in 2027: expert analysis from Professor Neil Lawrence</title>
-    <link>https://www.cam.ac.uk/news/ai-in-2027-expert-analysis-from-professor-neil-lawrence</link>
-    <guid isPermaLink="true">https://www.cam.ac.uk/news/ai-in-2027-expert-analysis-from-professor-neil-lawrence</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Cambridge professor Neil Lawrence argues that machines can now carry out abstract deductive reasoning once regarded as a human strength, while contending that intelligence also involves shared experiences such as living and suffering together. He expects AI to affect fields such as cybersecurity, noting that systems can both work out ways to cause breaches and help defend against them. AI-generated summary. Source: University of Cambridge.</description>
-  </item>
-  <item>
-    <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
-    <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>MIT and Google Quantum AI announce that a Google quantum computing system will be installed at the planned MIT Quantum Systems Laboratory, which is due to open in 2028. The institutions say it will give researchers from MIT and other eligible institutions dedicated on-site access, and that it will be the first such installation by the company in a university lab. AI-generated summary. Source: MIT News.</description>
   </item>
 </channel>
 </rss>
