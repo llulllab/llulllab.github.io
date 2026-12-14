@@ -17,6 +17,14 @@
     <description>A recurring theme in the week's preprints is that measured agent behaviour depends heavily on the conditions of measurement. One preprint evaluates four models across three open-source agent harnesses and vendor command-line tools in five safety settings. It reports that changing the harness alone shifted safety-relevant behaviour by up to 46 percentage points, and its authors suggest that fixed-harness evaluations may misstate deployment risk. A related preprint treats pre-tool gates as fallible software and reports that identical guards shifted attack success by 50 to 62.5 points across 16 paired tasks. A third tests GPT-5.4-mini and MiniMax-M3 on 150 SWE-bench Verified tasks and reports that two ways of scoring under a step limit pick opposite winners on both harnesses. Amazon researchers report an audit of AutomationBench in which 40% of the 600 public tasks had defects, verdicts that three experts confirmed on 300 tasks. A re-test of 50 published findings on 20 models reports that 44% expired and 34% weakened, with findings on sycophancy and self-preference tending to persist. AI-generated analysis.</description>
   </item>
   <item>
+    <title>Health, energy, and software keep EU corporate R&amp;D growing</title>
+    <link>https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/health-energy-and-software-keep-eu-corporate-rd-growing-2026-12-14_en</link>
+    <guid isPermaLink="true">https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/health-energy-and-software-keep-eu-corporate-rd-growing-2026-12-14_en</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>The Joint Research Centre reports that companies in the EU raised their research and development investment during 2025 in seven of 11 sectors. According to the centre, health, energy and software kept overall corporate spending rising, while automotive, the biggest of the sectors, cut its outlay. AI-generated summary. Source: Joint Research Centre.</description>
+  </item>
+  <item>
     <title>Using self-healing chemistry to reconfigure 3D-printed materials</title>
     <link>https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2</link>
     <guid isPermaLink="true">https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2</guid>
@@ -479,14 +487,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>MIT aerospace engineers report Meridian, an algorithm that lets a robot work out its position without GPS by matching what its camera sees at ground level with aerial imagery. In a campus trial, a small rover carrying only an onboard camera and an aerial image of MIT located itself while moving along sidewalks. The work appears in an IEEE robotics journal. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>Reasoning system guides LLMs to choose the best problem-solving strategy</title>
-    <link>https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Researchers affiliated with Harvard, MIT, and an MIT-IBM computing lab built an automated system that helps large language models pick a fitting solution method, such as optimization, rephrase a problem to suit it, and call an external solver when needed. According to the article, testing on realistic problems spanning dozens of fields raised average model accuracy by over 34 percent. AI-generated summary. Source: MIT News.</description>
   </item>
 </channel>
 </rss>
