@@ -9,6 +9,38 @@
   <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>A Hugging Face post describes Ash, a setup that drives a physical robot arm from a Jetson device with 8 GB of memory. According to the post, the skills used to control the arm were learned in simulation and then run on the real hardware. AI-generated summary. Source: Hugging Face.</description>
+  </item>
+  <item>
+    <title>How Gemini 4 is helping scientists accelerate their research</title>
+    <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Google DeepMind describes how scientists are using its Gemini 4 model in their work. The organisation says the model is helping researchers move their research forward more quickly. Only the title of the post is available here, so the specific research uses it covers are not given. AI-generated summary. Source: Google DeepMind.</description>
+  </item>
+  <item>
+    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>A Hugging Face post presents a Tabular Language Prediction Model developed by NVIDIA and Kumo-Labs. According to the post, the model is designed to bring in-context learning over tabular data to large language models, extending that kind of learning from tables to language model settings. AI-generated summary. Source: Hugging Face.</description>
+  </item>
+  <item>
+    <title>AI use is accelerating. So is the gap between companies.</title>
+    <link>https://openai.com/index/enterprise-ai-in-2027</link>
+    <guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI reports that enterprise use of AI more than doubled in 2026 and that agents spread across many industries. The company describes how leading firms work with AI, points to a widening gap between companies, and offers guidance on preparing for agent-based enterprises in 2027. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
     <title>Social scoring: Switzerland awards good and bad points</title>
     <link>https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi</link>
     <guid isPermaLink="true">https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi</guid>
@@ -31,6 +63,30 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Weekly analysis</category>
     <description>A recurring theme in the week's preprints is that measured agent behaviour depends heavily on the conditions of measurement. One preprint evaluates four models across three open-source agent harnesses and vendor command-line tools in five safety settings. It reports that changing the harness alone shifted safety-relevant behaviour by up to 46 percentage points, and its authors suggest that fixed-harness evaluations may misstate deployment risk. A related preprint treats pre-tool gates as fallible software and reports that identical guards shifted attack success by 50 to 62.5 points across 16 paired tasks. A third tests GPT-5.4-mini and MiniMax-M3 on 150 SWE-bench Verified tasks and reports that two ways of scoring under a step limit pick opposite winners on both harnesses. Amazon researchers report an audit of AutomationBench in which 40% of the 600 public tasks had defects, verdicts that three experts confirmed on 300 tasks. A re-test of 50 published findings on 20 models reports that 44% expired and 34% weakened, with findings on sycophancy and self-preference tending to persist. AI-generated analysis.</description>
+  </item>
+  <item>
+    <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
+    <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI reports that Ollive AI is developing an insurance layer covering liability that arises from AI systems. According to the account, the company uses the Decisions API to flag possible violations by agents and relies on Codex to test fixes for the problems that are found. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Managed workflows for quantum-classical applications</title>
+    <link>https://research.ibm.com/blog/managed-workflows?utm_medium=rss&amp;utm_source=rss</link>
+    <guid isPermaLink="true">https://research.ibm.com/blog/managed-workflows?utm_medium=rss&amp;utm_source=rss</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>IBM Research describes managed workflows intended for emerging quantum-centric supercomputing workloads. The company says the workflows help coordinate quantum processors, GPUs, storage and other compute resources at scale when running applications that combine quantum and classical computing. AI-generated summary. Source: IBM Research.</description>
+  </item>
+  <item>
+    <title>Mapping vulnerable communities: new global data by age and sex</title>
+    <link>https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/mapping-vulnerable-communities-new-global-data-age-and-sex-2026-12-14_en</link>
+    <guid isPermaLink="true">https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/mapping-vulnerable-communities-new-global-data-age-and-sex-2026-12-14_en</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>A newly released dataset offers population breakdowns by age and sex below the national level for 195 countries and territories, covering the period from the 1970s through 2025. The announcement says the information could assist in directing responses to climate hazards, health needs and humanitarian relief toward vulnerable communities. AI-generated summary. Source: Joint Research Centre.</description>
   </item>
   <item>
     <title>Is insurance the answer?</title>
@@ -431,62 +487,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>OpenAI has published additional privacy information aimed at its users in Australia. The company describes what personal information its computer programs may draw on in order to manage user accounts and to personalise the services it offers to people in that country. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>A Unified Framework for Probability Estimation of Data-Dependent Events</title>
-    <link>https://machinelearning.apple.com/research/unified-framework-probability-estimation</link>
-    <guid isPermaLink="true">https://machinelearning.apple.com/research/unified-framework-probability-estimation</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>The work addresses estimating how much probability an unknown distribution D places on an event that a known function G derives from a sample S of n independent draws, using only G and S with no further samples. The authors say this setup covers missing mass, adaptive data analysis and post-selection inference targets, and predictor test error examined by Gastpar et al. (2024a,b). AI-generated summary. Source: Apple Machine Learning Research.</description>
-  </item>
-  <item>
-    <title>Shoring up the AutomationBench benchmark</title>
-    <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
-    <guid isPermaLink="true">https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Amazon researchers report an audit of the 600 public tasks in AutomationBench, a benchmark where agents complete multistep business workflows in simulated software services and are graded by hidden assertions. Using over 32,000 rollouts with three models and two harnesses plus an agentic review of trajectories, they say 40% of tasks had defects. Three experts manually checked 300 tasks and confirmed the verdicts. AI-generated summary. Source: Amazon Science.</description>
-  </item>
-  <item>
-    <title>ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context</title>
-    <link>https://machinelearning.apple.com/research/astra-bench</link>
-    <guid isPermaLink="true">https://machinelearning.apple.com/research/astra-bench</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Apple researchers present ASTRA-bench, a benchmark for tool-using assistant agents that combines personal context changing over time, an interactive toolbox and complex user requests. They describe an event-driven pipeline that generates 2,413 scenarios across four protagonists. The scenarios are annotated by referential, functional and informational complexity and used to evaluate existing models. AI-generated summary. Source: Apple Machine Learning Research.</description>
-  </item>
-  <item>
-    <title>Reconstructing molecular structures with AI</title>
-    <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-    <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI and Ligo Biosciences describe CryoAnalysisBench, a set of 100 cryo-electron microscopy tasks designed to test how AI systems reconstruct molecular structures. OpenAI reports that its GPT-6.2 Astra model reached results comparable to those of experts on some of the simpler structures in the set. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks</title>
-    <link>https://machinelearning.apple.com/research/knack-sample-efficient-learning</link>
-    <guid isPermaLink="true">https://machinelearning.apple.com/research/knack-sample-efficient-learning</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Apple researchers describe Knack, built on a 0.8 billion parameter Qwen model, which learns online while serving classification, tagging and reranking requests without human labels. They say one component retrieves 50 candidates from a frozen layer bank and ranks them in a single pass. An asynchronous teacher meanwhile labels a subset of inputs selected with distribution shift in mind. AI-generated summary. Source: Apple Machine Learning Research.</description>
-  </item>
-  <item>
-    <title>Formally verifying authorization decisions with Verus</title>
-    <link>https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</link>
-    <guid isPermaLink="true">https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Amazon Science describes how AWS applies formal verification with the Verus tool to its identity and access management service, which decides whether requests are authorized. The post says the goal is a mathematical proof that the code permits exactly the actions allowed by customer policies and nothing else. AWS says it began adding such verification to its authorization stack in 2019. AI-generated summary. Source: Amazon Science.</description>
-  </item>
-  <item>
-    <title>Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations</title>
-    <link>https://arxiv.org/abs/2612.17334</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.17334</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose Generative Action Synthesis, which learns the gap between commanded and observed hand joints from teleoperation data and uses it to infer joint commands for motion-capture or exoskeleton demonstrations. They report zero-shot labeling across varied dexterous tasks and policies that beat state-as-action and fixed-offset baselines. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
