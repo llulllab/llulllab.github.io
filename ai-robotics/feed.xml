@@ -6,8 +6,40 @@
   <atom:link href="https://llulllab.com/ai-robotics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Research and policy news on artificial intelligence and robotics, updated three times a day from the public feeds of research laboratories, universities and EU institutions, with a daily selection of new research papers. Each item has a short summary and a link to the source. AI-generated summaries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
+  <item>
+    <title>A probe burrows through the sand like a sandworm from Dune</title>
+    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</link>
+    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>ETH Zurich researchers report building a probe that can dig its own way into the ground. It is intended to make subsoil investigation for construction projects such as buildings and bridges less slow and costly. The team says it is running laboratory tests of how the device moves through sand. AI-generated summary. Source: ETH Zurich.</description>
+  </item>
+  <item>
+    <title>AliExpress outlines corrective measures to terminate breaches of the Digital Services Act</title>
+    <link>https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act</link>
+    <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>The European Commission says it has accepted an AliExpress action plan addressing Digital Services Act infringements concerning illegal products on its marketplace. The commitments include quantitative risk indicators, an assessment of staffing needs for content moderation, and an examination of how its recommender and advertising systems may amplify the spread of such products. AI-generated summary. Source: European Commission.</description>
+  </item>
+  <item>
+    <title>Guidelines on trusted flaggers under the Digital Services Act</title>
+    <link>https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act</link>
+    <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>The European Commission has published guidelines on the trusted flagger mechanism in Article 22 of the Digital Services Act. Trusted flaggers are independent bodies that report specific illegal content to platforms. The document covers how Digital Services Coordinators award this status and sets out eligibility conditions, including proven expertise, independence from platforms and impartiality. AI-generated summary. Source: European Commission.</description>
+  </item>
+  <item>
+    <title>AI alignment: ensuring AI does what it should</title>
+    <link>https://www.mpg.de/27155860/ai-alignment-ensuring-ai-does-what-it-should</link>
+    <guid isPermaLink="true">https://www.mpg.de/27155860/ai-alignment-ensuring-ai-does-what-it-should</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>A Max Planck Society article looks at AI alignment, the effort to make AI systems act only in line with what people actually intend. It sets out to explain why achieving this match between system behaviour and human wishes turns out to be hard. AI-generated summary. Source: Max Planck Society.</description>
+  </item>
   <item>
     <title>Dynamic Weird Machine Programming</title>
     <link>https://openai.com/index/dynamic-weird-machine-programming</link>
@@ -455,38 +487,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors release FM-Pochi-32B, a 32B model whose weights, training data, code and intermediate checkpoints are all public, built to study how mathematical reasoning emerges. They report a human-graded score of 21 of 42 on IMO 2026 problems, with weights released before the exam, and 28 of 42 on IMO 2025. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance</title>
-    <link>https://arxiv.org/abs/2612.16841</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16841</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors train residual PPO policies for exoskeleton assistance using reward surrogates for spinal joint moment, muscle activity, discomfort and preference, with training taking under five hours on a CPU. They report reduced simulated spinal loads and, in 12 participants, lower erector spinae activity during 15 kg lifts compared with a baseline controller. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Reflexshield: force-estimated action blending for compliant humanoid control</title>
-    <link>https://arxiv.org/abs/2612.16264</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16264</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>Taking inspiration from the human withdrawal reflex, the authors add a learned safety layer to a frozen humanoid locomotion policy. The layer estimates interaction forces from proprioception and blends nominal actions toward relaxed targets for each joint. Simulation and hardware tests show lower-body softening, recovery after release, and directional arm yielding. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Reliability Must Be A Protocol-Level Requirement of the Agentic Web</title>
-    <link>https://arxiv.org/abs/2612.16953</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16953</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors argue that stateless agent protocols such as MCP cannot stop agents from committing to answers built on corrupted tool outputs. They implement a session-layer proof of concept, ACP. Under injected semantic noise on four benchmarks, they report that ACP produced no false commitments, while MCP had rates between 0.27 and 1.00. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters</title>
-    <link>https://arxiv.org/abs/2612.16120</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16120</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors build an LLM agent that carries out systematic reviews of epidemiological parameters end to end, starting from a Boolean query and ending at pooled estimates. On 22 published COVID-19 and mpox reviews, they report completion within hours and estimates close to the published values, such as 0.19 days error for COVID-19 serial interval. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
