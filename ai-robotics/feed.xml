@@ -9,6 +9,14 @@
   <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>What if sharing memory could make AI smarter?</title>
+    <link>https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&amp;utm_source=rss</link>
+    <guid isPermaLink="true">https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&amp;utm_source=rss</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>IBM researchers describe an architecture meant to lower the memory consumed by looped transformers. They say the design also improves model performance. The work is presented as a response to memory becoming a constraint on AI systems, and the title points to shared memory as the central idea behind the method. AI-generated summary. Source: IBM Research.</description>
+  </item>
+  <item>
     <title>A probe burrows through the sand like a sandworm from Dune</title>
     <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</link>
     <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</guid>
@@ -31,6 +39,22 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>The European Commission has published guidelines on the trusted flagger mechanism in Article 22 of the Digital Services Act. Trusted flaggers are independent bodies that report specific illegal content to platforms. The document covers how Digital Services Coordinators award this status and sets out eligibility conditions, including proven expertise, independence from platforms and impartiality. AI-generated summary. Source: European Commission.</description>
+  </item>
+  <item>
+    <title>Cell biology is in its golden era</title>
+    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/globe-die-zellbiologie-erlebt-ihr-goldenes-zeitalter.html</link>
+    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/globe-die-zellbiologie-erlebt-ihr-goldenes-zeitalter.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>In a conversation published by ETH Zurich, Annette Oxenius and Stephen Quake discuss research on single cells. Their topics range from virtual cells to next-generation therapies. The two argue that understanding individual cells could be one of the central scientific challenges of the present era. AI-generated summary. Source: ETH Zurich.</description>
+  </item>
+  <item>
+    <title>How Meesho lets AI clear low-risk pull requests</title>
+    <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Meesho has developed an automated code review tool that allows artificial intelligence to approve pull requests considered low in risk. The system, created using GPT‑6.1 Sol along with the Codex SDK, searches for bugs that can be confirmed and sends riskier modifications to people for examination. AI-generated summary. Source: OpenAI.</description>
   </item>
   <item>
     <title>AI alignment: ensuring AI does what it should</title>
@@ -463,30 +487,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors propose live imitation, which runs gradient updates while human interventions are being collected and deploys the newest weights at every policy query, beginning from a randomly initialized policy. Across nine real bimanual tasks, they report 88 to 100% success on seven tasks within 17 to 40 minutes of robot power-on. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Under Insufficient Evidence, Decision Models Become Confidently Wrong, and a Decision Sink Fixes It</title>
-    <link>https://arxiv.org/abs/2612.16699</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16699</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors find that foundational decision models become confidently wrong when the context cannot answer the question, and they attribute this to the softmax over answer options. They add an evidence-independent decision sink option and report that confidently wrong answers fall from 33-39% to 2-4%, with accuracy on sufficient context staying within 1%. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Visual State-Attention Stagnation for Detecting and Escaping VLA Failures</title>
-    <link>https://arxiv.org/abs/2612.16143</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16143</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors observe that vision-language-action policies caught in failure loops show little change in visual state and action-related attention. They build a training-free detector on this signal, plus an amplification method to escape such loops, and report gains over existing detectors and higher task success across four policies and on a real robot. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning</title>
-    <link>https://arxiv.org/abs/2612.17241</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.17241</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors release FM-Pochi-32B, a 32B model whose weights, training data, code and intermediate checkpoints are all public, built to study how mathematical reasoning emerges. They report a human-graded score of 21 of 42 on IMO 2026 problems, with weights released before the exam, and 28 of 42 on IMO 2025. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
