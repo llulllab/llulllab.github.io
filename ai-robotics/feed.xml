@@ -9,6 +9,102 @@
   <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Dynamic Weird Machine Programming</title>
+    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+    <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI reports using a model it calls GPT-6 Cyber together with a technique known as dynamic weird machine programming to evaluate a vulnerability in the HTTP/2 implementation of the NGINX web server. According to the company, the work suggests that some software flaws could be exploited more dependably than earlier assessments assumed. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>The judgement bubble</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>In an essay published by OpenAI, Hemanth Asirvatham and Elliott Mokski examine whether human judgement keeps a role once AI systems surpass people. The authors argue that the costs involved in acting on advice leave space for human decision making, even in a world with superintelligent AI. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Putting the rhythm into algorithm</title>
+    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/putting-the-rhythm-into-algorithm.html</link>
+    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/putting-the-rhythm-into-algorithm.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>ETH Zurich has published a profile of its alumna Hanna Ragnarsdóttir, who develops AI applications for Apple. According to the piece, she uses her love of dance as a means of exploring how humans interact with machines. AI-generated summary. Source: ETH Zurich.</description>
+  </item>
+  <item>
+    <title>Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors</title>
+    <link>https://arxiv.org/abs/2612.24864</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.24864</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose ExTra, which treats the gap between commanded and reached positions on a compliant arm as an implicit force signal. A lightweight residual predicted from estimated external joint torque is added to a standard VLA. On four real contact-rich tasks, they report raising pi0.5 success from 40% to 85% without force sensors. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Sentience Engineering: How to Stop Worrying About AI Consciousness</title>
+    <link>https://arxiv.org/abs/2612.25026</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25026</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose sentience engineering, a research direction that measures and suppresses the functional properties some theories link to AI consciousness and emotion, and they build an evaluation suite for these measures. They report a method that lowers functional sentience in several open-weight models while keeping capabilities, plus a variant that shifts valenced states toward positive wellbeing. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation</title>
+    <link>https://arxiv.org/abs/2612.24939</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.24939</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce RehearseBot, a multi-agent system that rebuilds the observed scene as an isolated physics sandbox where a robot program is rehearsed and checked against a formal task specification and safety constraints before real execution. They report 75% success on long-horizon simulated tasks versus 40% for the strongest baseline, and 68.3% safe success on ManiGuard. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Measurable planning signals rarely govern action in chain-of-thought language agents</title>
+    <link>https://arxiv.org/abs/2612.24075</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.24075</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Testing four open-weights language models on a drifting two-step decision task, the authors fit a dynamic hidden Markov model to actions and find that chain-of-thought mainly strengthens learning from recent outcomes rather than planning. They also report that hidden-layer planning signals emerge under chain-of-thought but do not track behavioral control across architectures. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real</title>
+    <link>https://arxiv.org/abs/2612.23888</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.23888</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present INVAR, a self-supervised visual encoder that distills many simulation randomizations into an appearance-invariant representation, trained without real images. Policies trained on nominal simulation with the frozen encoder transfer zero-shot to real robots, and they report roughly double the success of pretrained encoders with standard domain randomization in dexterous and gripper manipulation. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>The Case for Machine Cognition</title>
+    <link>https://arxiv.org/abs/2612.25135</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25135</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors argue for establishing machine cognition, the study of whatever cognitive processes underlie the behavior of learnt systems, as a branch of cognitive science alongside human and animal cognition. They contend that traits such as copying, resetting and inspection call for methods that neither assume nor exclude human-like processes, and propose a shared scope and principles. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>A trainable world-model environment platform for embodied animal simulation</title>
+    <link>https://arxiv.org/abs/2612.23869</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.23869</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present a trainable world-model platform that replaces prewritten environmental and sensory physics in six worm, fly and fish simulators while keeping their neural circuits and controllers fixed. They report simulations that match recorded animals more closely than the original simulators, and a contact operator that transfers zero-shot between fly body models. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
+    <link>https://arxiv.org/abs/2612.25063</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25063</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors tested 13 agent models and 27 monitor models on 491 paired main and side tasks, fitting a statistical model that relates hidden side task skill and detection skill to monitor AUROC. They report that both abilities track general capability and rise roughly linearly over time, with the monitor frontier keeping pace with agents in most bootstrap samples. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics</title>
+    <link>https://arxiv.org/abs/2612.25066</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25066</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors argue that raw pass rates from LLM judges are biased and carry confidence intervals that ignore judge misclassification, making them unreliable for assurance claims. Applying a known correction, they show a worked example crossing a deployment threshold and report that a JailbreakBench attack success rate for GPT-4 drops from 34.0% to 27.0%. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
     <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
     <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
@@ -391,102 +487,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors build an LLM agent that carries out systematic reviews of epidemiological parameters end to end, starting from a Boolean query and ending at pooled estimates. On 22 published COVID-19 and mpox reviews, they report completion within hours and estimates close to the published values, such as 0.19 days error for COVID-19 serial interval. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies</title>
-    <link>https://arxiv.org/abs/2612.16912</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16912</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose CodeScaff, which treats programs written by coding agents as temporary scaffolds for training reinforcement learning teachers, whose demonstrations and corrections then train a visuomotor student. They report teacher success of 95.9% versus 21.9% for the original programs across ten simulated tasks, plus zero-shot deployment on a mobile bimanual robot where corrections beat behavior cloning on six real tasks. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Honoring human rights defenders</title>
-    <link>https://openai.com/index/honoring-human-rights-defenders</link>
-    <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Marking Human Rights Day, OpenAI says it is sharing resources for human rights defenders who rely on AI tools. The company describes guidance on how to protect their accounts, how to manage their data and how to report concerns they encounter. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning</title>
-    <link>https://arxiv.org/abs/2612.16706</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16706</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present ALTER, in which LoRA fine-tuning learns a new manipulation task and a language-model agent then writes a gradient-free program editing weights so the update activates only on new-task inputs. On LIBERO-PRO tasks with a VLA policy, they report forgetting of old skills is cut by 88 to 94 percent. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models</title>
-    <link>https://arxiv.org/abs/2612.16238</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16238</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors study reward models that rank polished but incorrect responses above correct ones, and propose two post-hoc fixes: weight-space task arithmetic and a style-regularized linear probe on frozen features. Across four reward models, they report improved ranking under style-correctness conflicts with broader performance largely preserved. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</title>
-    <link>https://arxiv.org/abs/2612.17072</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.17072</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce OpenSauce, a framework where coding agents distill debugging experience into platform-agnostic task skills that other agents adapt to new robots through platform-specific interfaces. They report large gains in transfer success across simulation and real robots, with lower adaptation cost than VLA and world action model baselines. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>What to Follow in In-Context Imitation Learning</title>
-    <link>https://arxiv.org/abs/2612.16879</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16879</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce OPTIC, a benchmark separating whether in-context imitation policies follow the demonstrated object or the demonstrated position. Testing six policies, they report a strong preference for position that stems from training pairs sharing both cues, and that changing the pairs shifts this behavior. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding</title>
-    <link>https://arxiv.org/abs/2612.16946</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16946</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors train a policy that adjusts the stiffness and damping of a three-degree-of-freedom spine within each stride of a bounding quadruped, leaving the gait and leg control unchanged. They report faster bounding than with the best fixed gains in simulation and on hardware, with the spine kept stiff near touchdown. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Do LLMs Notice Implausible Tabular Values During Prediction?</title>
-    <link>https://arxiv.org/abs/2612.17152</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.17152</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors build a perturbation framework to test whether language models notice implausible values in clinical tabular inputs, measuring flagging, ignoring, and silent prediction shifts. Across three tasks and eight models, they report that models rarely flag such values and often change predictions without mentioning them. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Real-Time VLAs with World Model Foresight</title>
-    <link>https://arxiv.org/abs/2612.17132</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.17132</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose WM4VLA, which uses a horizon-conditioned world model to forecast the observation at execution time so that a VLA plans its next action chunk from that forecast rather than a stale frame. They report reducing world-model latency to tens of milliseconds and outperforming asynchronous VLA baselines in simulation and conveyor picking. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video</title>
-    <link>https://arxiv.org/abs/2612.16265</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16265</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose having an LLM watch a brief demonstration video and produce a compact differentiable equation-based robot model, whose constants are fitted from a few trajectories before controllers are trained inside it. On 6 tasks with a simulated Go2 quadruped and Panda arm, they report median scores of 0.80-1.00 using 3.0k-37.5k target steps, versus 88M-610M steps for model-free learning in true physics. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</title>
-    <link>https://arxiv.org/abs/2612.16477</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16477</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The paper argues that pre-tool gates in agent harnesses are fallible software and models their behavior when no verdict is issued, using a two-dimensional failure semantics that separates enforcement from liveness. Across 1,498 deduplicated runs on six primary and two held-out harnesses, the authors report the model matched observed behavior and identical guards shifted attack success by 50-62.5 pp across 16 paired tasks. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Additional privacy information for Australian users</title>
-    <link>https://openai.com/policies/au-privacy-information</link>
-    <guid isPermaLink="true">https://openai.com/policies/au-privacy-information</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI has published additional privacy information aimed at its users in Australia. The company describes what personal information its computer programs may draw on in order to manage user accounts and to personalise the services it offers to people in that country. AI-generated summary. Source: OpenAI.</description>
   </item>
 </channel>
 </rss>
