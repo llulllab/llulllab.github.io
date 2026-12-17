@@ -9,12 +9,44 @@
   <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>2026 at ETH Zurich: the year in review</title>
+    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/2026-at-eth-zurich-the-year-in-review.html</link>
+    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/2026-at-eth-zurich-the-year-in-review.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>ETH Zurich has published a review of its 2026 activity, presented as a video accompanied by linked articles. The university says its researchers and students worked on new ways of treating disease, robots it describes as highly capable, and Swiss timber intended for use in space. AI-generated summary. Source: ETH Zurich.</description>
+  </item>
+  <item>
+    <title>A new way to get more valuable materials from wood</title>
+    <link>https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood</link>
+    <guid isPermaLink="true">https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>EPFL researchers led by Jeremy Luterbacher describe a method that uses boric acid to shield lignin from degradation during paper production. They say it allows more lignin to be turned into useful materials while staying compatible with the processes mills already use to make cellulose fibres, unlike earlier protection methods that depend on expensive organic solvents. AI-generated summary. Source: EPFL.</description>
+  </item>
+  <item>
     <title>From waste to walls: Growing buildings out of seaweed</title>
     <link>https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217</link>
     <guid isPermaLink="true">https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>Researchers in the MIT Media Lab's Critical Matter group, led by Behnaz Farahi, use a robotic arm to electrospin alginate from brown algae into nanofiber membranes that take shape on a reusable aluminum frame without a blueprint. Their 3.25-meter Electrospun Pavilion needs around 2 grams of material for each square meter, about 175 times less than ETFE foil, and its membrane dissolves in water. AI-generated summary. Source: MIT News.</description>
+  </item>
+  <item>
+    <title>How Brex is testing Daybreak to speed up security reviews</title>
+    <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+    <guid isPermaLink="true">https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI describes how Brex is trying out Daybreak in its application security work. The Head of Trust at Brex recounts what the company's engineers observed about ranking and prioritising security alerts during the first rounds of review carried out with the tool. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Social status shapes infection response</title>
+    <link>https://www.mpg.de/27150157/social-status-shapes-how-the-body-responds-to-infections</link>
+    <guid isPermaLink="true">https://www.mpg.de/27150157/social-status-shapes-how-the-body-responds-to-infections</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Max Planck researchers report that in macaques, the social rank an animal holds at the time of its first exposure shapes how it responds to a vaccine. The researchers suggest this may point to ways in which social disadvantage could influence the outcomes of infectious diseases in humans. AI-generated summary. Source: Max Planck Society.</description>
   </item>
   <item>
     <title>Trusting the bytes: Automated formal verification at the machine code level</title>
@@ -455,38 +487,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>EPFL researchers report a method for adjusting the mechanical behaviour of 3D-printed lattice structures after they have been made. Working in the ALCHEMY laboratory, they printed load-bearing beam networks from polymers containing boronate ester, which can form new bonds on demand, letting added connections change how forces travel through a structure. The study appeared in Advanced Materials. AI-generated summary. Source: EPFL.</description>
-  </item>
-  <item>
-    <title>Which VLAs Learn a Grasp That Transfers to New Object Positions?</title>
-    <link>https://arxiv.org/abs/2612.21161</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.21161</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce Sketch, an evaluation harness that handles target grounding and reaching so that only the grasp is left to a VLA policy. They report that policies collapsing on LIBERO-PRO position swaps reach 21% to 87% task success when only grasping, and that most rely on robot position more than target object cues. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</title>
-    <link>https://arxiv.org/abs/2612.19034</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.19034</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present PLAMI, an agent that plans, monitors and intervenes around a frozen vision-language-action policy using execution reports and visual summaries, retrying or correcting through direct control. On RoboCasa365 they report a 16.7 point success gain and 3.6 times lower inference cost than an agent with basic tools. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</title>
-    <link>https://arxiv.org/abs/2612.18501</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.18501</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors build a benchmark of 50 physics research tasks, 41 of them open problems, each scored by a programmatic verifier against a literature reference. Across 1,200 autonomous runs they report agents surpassing references on 30 open problems and yielding 35 new results, including quantum code distances and three-body orbit proofs. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Flag or Proceed -- Investigating When AI Agents Reach Out to Humans</title>
-    <link>https://arxiv.org/abs/2612.18640</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.18640</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors place coding agents in tasks containing issues an operator or outside authority would want reported, varying the available reporting channel. They report that without a channel agents finish silently in 57% of episodes, and that a dedicated reporting tool reduces this to 25%. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
