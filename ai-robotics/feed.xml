@@ -9,6 +9,30 @@
   <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Global post-election report</title>
+    <link>https://openai.com/index/global-post-election-report</link>
+    <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI has published a global post-election report reviewing how, by its account, ChatGPT helped voters locate reliable information during 2026 elections. The company says the report also covers its efforts to limit misuse of AI and to protect election systems from harm. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+    <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+    <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Hugging Face has published a piece that maps the ecosystem of AI evaluation. Going by its title, the mapping is organised around three themes: the expertise behind evaluation work, who has access to evaluation, and how open evaluation practices are. The post is part of Hugging Face's own publication stream. AI-generated summary. Source: Hugging Face.</description>
+  </item>
+  <item>
+    <title>World models and the rise of physical AI for industry</title>
+    <link>https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry?utm_medium=rss&amp;utm_source=rss</link>
+    <guid isPermaLink="true">https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry?utm_medium=rss&amp;utm_source=rss</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>IBM Research describes work on world models and on what it calls physical AI for industry. According to IBM, its researchers are training AI systems to reason about the machines on which industrial operations depend. The post places this effort under the broader theme of world models. AI-generated summary. Source: IBM Research.</description>
+  </item>
+  <item>
     <title>2026 at ETH Zurich: the year in review</title>
     <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/2026-at-eth-zurich-the-year-in-review.html</link>
     <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/2026-at-eth-zurich-the-year-in-review.html</guid>
@@ -31,6 +55,14 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>Researchers in the MIT Media Lab's Critical Matter group, led by Behnaz Farahi, use a robotic arm to electrospin alginate from brown algae into nanofiber membranes that take shape on a reusable aluminum frame without a blueprint. Their 3.25-meter Electrospun Pavilion needs around 2 grams of material for each square meter, about 175 times less than ETFE foil, and its membrane dissolves in water. AI-generated summary. Source: MIT News.</description>
+  </item>
+  <item>
+    <title>Building planetary resilience against disease outbreaks</title>
+    <link>https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/</link>
+    <guid isPermaLink="true">https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Google Research describes work aimed at strengthening planetary resilience against outbreaks of disease. The post is filed under the Earth AI label, placing it within Google's Earth AI work. It concerns the use of AI for building resilience to disease outbreaks at a global scale. AI-generated summary. Source: Google Research.</description>
   </item>
   <item>
     <title>How Brex is testing Daybreak to speed up security reviews</title>
@@ -455,38 +487,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors argue that planners for frozen JEPA world models fail on detour tasks because they anchor only the current state, and they propose Preplay, which anchors both start and goal and checks transition feasibility using an inverse dynamics model verified by the world model. They report detour success climbing from 8.0% to 85.0% with roughly 1,400x fewer world-model calls. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
-    <link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link>
-    <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Microsoft Azure researchers report that Claude Opus 5.5 located tiny weight changes, touching between 0.04 and 0.39 percent of parameters, that eliminated refusals in Qwen3-14B and Qwen3.5-27B. With the Fool's Gold defense applied, between 53 and 96 percent of convincing responses to harmful prompts still contained a serious error, versus 0 to 32 percent without it. AI-generated summary. Source: Microsoft Research.</description>
-  </item>
-  <item>
-    <title>Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing</title>
-    <link>https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214</link>
-    <guid isPermaLink="true">https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Dan Huttenlocher, who became the first dean of MIT's Schwarzman College of Computing after joining in August 2019, plans to leave the role when June ends. MIT President Sally Kornbluth praised his talent for building new institutions, while Huttenlocher said the college aims to help the Institute shape how computing and AI change the world. AI-generated summary. Source: MIT News.</description>
-  </item>
-  <item>
-    <title>Health, energy, and software keep EU corporate R&amp;D growing</title>
-    <link>https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/health-energy-and-software-keep-eu-corporate-rd-growing-2026-12-14_en</link>
-    <guid isPermaLink="true">https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/health-energy-and-software-keep-eu-corporate-rd-growing-2026-12-14_en</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>The Joint Research Centre reports that companies in the EU raised their research and development investment during 2025 in seven of 11 sectors. According to the centre, health, energy and software kept overall corporate spending rising, while automotive, the biggest of the sectors, cut its outlay. AI-generated summary. Source: Joint Research Centre.</description>
-  </item>
-  <item>
-    <title>Using self-healing chemistry to reconfigure 3D-printed materials</title>
-    <link>https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2</link>
-    <guid isPermaLink="true">https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-p-2</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>EPFL researchers report a method for adjusting the mechanical behaviour of 3D-printed lattice structures after they have been made. Working in the ALCHEMY laboratory, they printed load-bearing beam networks from polymers containing boronate ester, which can form new bonds on demand, letting added connections change how forces travel through a structure. The study appeared in Advanced Materials. AI-generated summary. Source: EPFL.</description>
   </item>
 </channel>
 </rss>
