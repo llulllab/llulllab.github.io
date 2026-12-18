@@ -9,6 +9,22 @@
   <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Expanding access for quantum hardware research</title>
+    <link>https://research.ibm.com/blog/falcon-2026?utm_medium=rss&amp;utm_source=rss</link>
+    <guid isPermaLink="true">https://research.ibm.com/blog/falcon-2026?utm_medium=rss&amp;utm_source=rss</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>IBM Research announces that it is making its IBM Quantum Falcon chip available to a selected group of organizations. The company says the aim is to support research and education and to help grow the wider ecosystem around quantum hardware. AI-generated summary. Source: IBM Research.</description>
+  </item>
+  <item>
+    <title>Farewell to a gifted networker</title>
+    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/farewell-to-a-gifted-networker.html</link>
+    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/farewell-to-a-gifted-networker.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>ETH Zurich reports that Joël Mesot will retire at the end of 2026 after eight years as the university's president. The university says that during his tenure he shaped its institutional culture, strengthened links with policymakers and business leaders, and found new sources of funding to secure its future. AI-generated summary. Source: ETH Zurich.</description>
+  </item>
+  <item>
     <title>To adapt an AI model to a small device, keep its training notes concise</title>
     <link>https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</link>
     <guid isPermaLink="true">https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</guid>
@@ -471,22 +487,6 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>EPFL researcher Johan Rochel co-authored a study, commissioned by TA-SWISS, on social scoring, in which behaviour is measured, scored and tied to consequences. The study describes incentive-based systems meant to steer behaviour and decision-based systems used to inform choices. It reports that Swiss companies already apply such schemes, such as step-count discounts and credit ratings, and that government interest is growing. AI-generated summary. Source: EPFL.</description>
-  </item>
-  <item>
-    <title>AI agents help Cambridge researchers top cosmology competition: but only with human ‘steering’</title>
-    <link>https://www.cam.ac.uk/research/news/ai-agents-help-cambridge-researchers-top-cosmology-competition-but-only-with-human-steering</link>
-    <guid isPermaLink="true">https://www.cam.ac.uk/research/news/ai-agents-help-cambridge-researchers-top-cosmology-competition-but-only-with-human-steering</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Researchers from Cambridge and ENS Paris used a multi-agent AI system named Denario to win one of three leaderboards in the FAIR Universe cosmology contest held at NeurIPS in December 2025. According to the team, human experts guided the agents by judging which approaches merited pursuit, and they caution that AI may soon start posing scientific questions itself. AI-generated summary. Source: University of Cambridge.</description>
-  </item>
-  <item>
-    <title>Weekly analysis: Evaluation conditions, embodied safeguards and agents editing weights</title>
-    <link>https://llulllab.com/ai-robotics/weekly/2026-W51/</link>
-    <guid isPermaLink="true">https://llulllab.com/ai-robotics/weekly/2026-W51/</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Weekly analysis</category>
-    <description>A recurring theme in the week's preprints is that measured agent behaviour depends heavily on the conditions of measurement. One preprint evaluates four models across three open-source agent harnesses and vendor command-line tools in five safety settings. It reports that changing the harness alone shifted safety-relevant behaviour by up to 46 percentage points, and its authors suggest that fixed-harness evaluations may misstate deployment risk. A related preprint treats pre-tool gates as fallible software and reports that identical guards shifted attack success by 50 to 62.5 points across 16 paired tasks. A third tests GPT-5.4-mini and MiniMax-M3 on 150 SWE-bench Verified tasks and reports that two ways of scoring under a step limit pick opposite winners on both harnesses. Amazon researchers report an audit of AutomationBench in which 40% of the 600 public tasks had defects, verdicts that three experts confirmed on 300 tasks. A re-test of 50 published findings on 20 models reports that 44% expired and 34% weakened, with findings on sycophancy and self-preference tending to persist. AI-generated analysis.</description>
   </item>
 </channel>
 </rss>
