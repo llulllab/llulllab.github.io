@@ -6,8 +6,24 @@
   <atom:link href="https://llulllab.com/ai-robotics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Research and policy news on artificial intelligence and robotics, updated three times a day from the public feeds of research laboratories, universities and EU institutions, with a daily selection of new research papers. Each item has a short summary and a link to the source. AI-generated summaries.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
+  <item>
+    <title>Scaling Laws for Speech-Only Language Models</title>
+    <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
+    <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Newer speech tokenisers encode acoustic and paralinguistic signals together with words, so spoken language models trained without text can capture both content and delivery. The authors examine how such models scale with compute versus text models, using an IsoFLOP method on more than 50 configurations trained from scratch on audio sampled from a 7M-hour collection. AI-generated summary. Source: Apple Machine Learning Research.</description>
+  </item>
+  <item>
+    <title>Concerto Biosciences is tapping into the power of microbial communities</title>
+    <link>https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</link>
+    <guid isPermaLink="true">https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Concerto Biosciences, a startup launched by MIT graduates, has spent six years using a phone-sized device to mix microbes in thousands of small wells, building what it describes as the world's biggest dataset on microbial interactions. Machine-learning models trained on these results forecast how new combinations will behave, guiding products such as eczema and yeast infection treatments and food additives. AI-generated summary. Source: MIT News.</description>
+  </item>
   <item>
     <title>Expanding access for quantum hardware research</title>
     <link>https://research.ibm.com/blog/falcon-2026?utm_medium=rss&amp;utm_source=rss</link>
@@ -471,22 +487,6 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>A Hugging Face post presents a Tabular Language Prediction Model developed by NVIDIA and Kumo-Labs. According to the post, the model is designed to bring in-context learning over tabular data to large language models, extending that kind of learning from tables to language model settings. AI-generated summary. Source: Hugging Face.</description>
-  </item>
-  <item>
-    <title>AI use is accelerating. So is the gap between companies.</title>
-    <link>https://openai.com/index/enterprise-ai-in-2027</link>
-    <guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI reports that enterprise use of AI more than doubled in 2026 and that agents spread across many industries. The company describes how leading firms work with AI, points to a widening gap between companies, and offers guidance on preparing for agent-based enterprises in 2027. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Social scoring: Switzerland awards good and bad points</title>
-    <link>https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi</link>
-    <guid isPermaLink="true">https://actu.epfl.ch/news/social-scoring-switzerland-awards-good-and-bad-poi</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>EPFL researcher Johan Rochel co-authored a study, commissioned by TA-SWISS, on social scoring, in which behaviour is measured, scored and tied to consequences. The study describes incentive-based systems meant to steer behaviour and decision-based systems used to inform choices. It reports that Swiss companies already apply such schemes, such as step-count discounts and credit ratings, and that government interest is growing. AI-generated summary. Source: EPFL.</description>
   </item>
 </channel>
 </rss>
