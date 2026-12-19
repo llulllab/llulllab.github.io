@@ -355,8 +355,7 @@
         <div class="stance-grid">
           <div class="stance-col">
             <h2><span class="l-en">Free to use</span><span class="l-fr">Gratuit</span></h2>
-            <p><span class="l-en">Clau is free, with no account and no subscription. If you choose to support it, that support is voluntary and does not unlock features or priority access.</span><span class="l-fr">Clau est gratuit, sans compte ni abonnement. Si vous choisissez de le soutenir, ce soutien est volontaire et ne débloque aucune fonctionnalité ni accès prioritaire.</span></p>
-            <a id="supportLink" class="support-link" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="l-en">Support Clau</span><span class="l-fr">Soutenir Clau</span></a>
+            <p><span class="l-en">Clau is free, with no account and no subscription.</span><span class="l-fr">Clau est gratuit, sans compte ni abonnement.</span></p>
           </div>
           <div class="stance-col">
             <h2><span class="l-en">Private by design</span><span class="l-fr">Confidentiel par conception</span></h2>
@@ -384,7 +383,6 @@
 
 <script>
   const API = 'https://clau-api.llulllab.com';
-  const DONATE_URL = 'https://buy.stripe.com/cNi9AS5aAfyP3o93XJ3Nm03'; // Stripe Payment Link (Support Clau, customer chooses amount)
   const MAX_DOC_CHARS = 500000; // ~125k tokens; the model context is the real ceiling
   // Server limits (server.mjs): a /develop body up to 900 KiB and at most 60 messages; a saved blob up to 1 MiB.
   const MAX_SEND_CHARS = 880 * 1024, MAX_SEND_TURNS = 59, MAX_SAVE_CHARS = 1024 * 1024 - 1024;
@@ -989,9 +987,6 @@
       setUpload(upTool, '', '', fr?'Impossible de lire ce fichier. Essayez .docx, .pdf ou .txt, ou collez le texte.':'Could not read that file. Try .docx, .pdf, or .txt, or paste the text.', seq);
     } finally { e.target.value=''; }
   };
-
-  // support button (donations) if a payment link is configured
-  if (DONATE_URL){ const s=document.getElementById('supportLink'); s.href=DONATE_URL; s.hidden=false; }
 
   // Links from the publication pages (2026-10-30): ?lang=fr|en sets the language and ?tool=<id> opens that tool.
   // Nothing else is read from the URL.
