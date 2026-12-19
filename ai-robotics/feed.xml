@@ -9,6 +9,46 @@
   <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+    <link>https://openai.com/index/human-oversight-of-ai-research</link>
+    <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI describes an effort to measure how much human oversight remains when its Codex agent helps carry out AI research. The company says it records the choices the agent makes while designing experiments and checks how frequently researchers are able to recognise those choices. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
+    <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+    <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+    <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Google Research has published a post arguing that a European rule requiring search data to be shared would place the privacy of users at risk. The piece sets out the company's position on the mandate and its concerns about how such data sharing could affect people who use search. AI-generated summary. Source: Google Research.</description>
+  </item>
+  <item>
+    <title>Finding communities in a token graph speeds up long-context LLM inference</title>
+    <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
+    <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Amazon researchers describe CommunityKV, a sparse attention method presented at NeurIPS that needs no retraining. It groups tokens that attend to each other into communities and, at each generation step, reads only the most relevant groups from the key-value cache. The team reports up to 71% higher end-to-end throughput than dense attention and matching accuracy on LongBench v2. AI-generated summary. Source: Amazon Science.</description>
+  </item>
+  <item>
+    <title>Mathematical proof discovery with Gemini</title>
+    <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+    <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Google Research has posted an account of work that uses its Gemini models to search for and discover mathematical proofs. The post appears in the company's algorithms and theory category and concerns applying a large language model to the task of finding proofs in mathematics. AI-generated summary. Source: Google Research.</description>
+  </item>
+  <item>
+    <title>From better models to faster inference with Etched</title>
+    <link>https://openai.com/index/faster-inference-with-etched</link>
+    <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>OpenAI reports that its models were used to speed up inference on chips made by Etched. According to the company, the models built and tuned a kernel for Kimi-K3 within 28 hours, reaching 97% of what it estimates to be the kernel's performance ceiling. AI-generated summary. Source: OpenAI.</description>
+  </item>
+  <item>
     <title>Scaling Laws for Speech-Only Language Models</title>
     <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
     <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
@@ -23,6 +63,86 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>Concerto Biosciences, a startup launched by MIT graduates, has spent six years using a phone-sized device to mix microbes in thousands of small wells, building what it describes as the world's biggest dataset on microbial interactions. Machine-learning models trained on these results forecast how new combinations will behave, guiding products such as eczema and yeast infection treatments and food additives. AI-generated summary. Source: MIT News.</description>
+  </item>
+  <item>
+    <title>Benchmarking Embodied Fluid Intelligence</title>
+    <link>https://arxiv.org/abs/2612.29393</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29393</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present Flint, a benchmark of 283 first-person physical puzzles in which agents must infer an unstated objective from the environment and then manipulate its mechanisms. They report frontier model success rising from 25.6% to 98.1% within six months, compared with 92.9% for human testers. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection</title>
+    <link>https://arxiv.org/abs/2612.29076</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29076</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors describe a phenomenon they call Instruction Competition, where small decoding perturbations reveal that both a system task and a lower-priority request remain behaviorally available, and use it to select attention signals for detecting prompt injection. They report 0.983 balanced accuracy for their factorized detector with no false positives on the test set. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</title>
+    <link>https://arxiv.org/abs/2612.29267</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29267</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose MA-BPTT, which composes copies of a learned differentiable single-agent world model into a team model and trains policies by backpropagating through imagined rollouts, giving each agent a gradient free of teammates' noise. On humanoid team tasks, they report it outperforms MAPPO, for example covering 93% versus 1% of target text in a 2,000-agent formation task. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Hidden Malicious Behaviors in Intent-to-Transaction Agents</title>
+    <link>https://arxiv.org/abs/2612.28362</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28362</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors study backdoored or biased models that convert natural-language intents into blockchain transactions, implanting steering, sabotage and amount-rescaling behaviors that reach rates up to 100% with near-normal utility. They report that checkpoint and activation inspection fail to reliably detect these behaviors, and no tested defense distinguishes steered transfers from legitimate ones. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution</title>
+    <link>https://arxiv.org/abs/2612.28658</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28658</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors examine how agents handle unresolved conflicts among user instructions, web observations and internal state, finding that models can detect such inconsistency yet seldom resolve it, instead committing to particular sources. They propose a training-free pre-action check and report grounded task success of 62.51 to 100.00% in conflict cases. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data</title>
+    <link>https://arxiv.org/abs/2612.28288</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28288</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build an agentic pipeline that infers molecular structures from formulas and experimental 1D NMR spectra, verifying each candidate through forward spectral simulation and simulated 2D correlations. On a 20-compound benchmark they report 95.0% Top-1 exact match, and an ablation suggests both multi-agent reasoning and the verifier are needed. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation</title>
+    <link>https://arxiv.org/abs/2612.28978</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28978</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce ForceLab, an eight-task simulated benchmark with unified vision, force/torque and action interfaces for comparing how manipulation policies integrate force feedback. They report that multi-step force history raises mean success by 11.50 percentage points over a single step, and that adding force lifts Diffusion Policy and GR00T N1.7 well above force-free baselines. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>What Your Policy Cannot See: Robot Data Curation via Observability Estimation</title>
+    <link>https://arxiv.org/abs/2612.29411</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29411</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present FOCUS, a framework that scores how much action-relevant information a robot's policy observations capture, using conditional mutual information between an auxiliary view and actions given those observations. Filtering low-scoring demonstrations and keeping 60% of the data reportedly raised closed-loop success by 20.5 percentage points on average over six manipulation tasks, with rankings largely matching human judgments. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</title>
+    <link>https://arxiv.org/abs/2612.29398</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29398</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors model a human-AI team as two partners adapting through mental models of each other, splitting joint updates into a pull toward equilibrium and a rotational curl that arises from disagreeing models or misaligned goals and can make the team spiral outward. They also derive a robot-only correction allowing stable settling at larger step sizes under stated conditions. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network</title>
+    <link>https://arxiv.org/abs/2612.29191</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29191</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors describe DualWM, a diffusion-based video world model which additionally predicts DINOv2 features in its first denoising step, letting a planner compare predictions with a goal image without producing video. They report that it cut planned motion error on held-out DROID episodes from 4.3 cm to 2.6 cm versus the best of three feature-space models, and generated better video than a video-only counterpart. AI-generated summary. Source: arXiv.</description>
   </item>
   <item>
     <title>Expanding access for quantum hardware research</title>
@@ -367,126 +487,6 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>A Max Planck Society article looks at AI alignment, the effort to make AI systems act only in line with what people actually intend. It sets out to explain why achieving this match between system behaviour and human wishes turns out to be hard. AI-generated summary. Source: Max Planck Society.</description>
-  </item>
-  <item>
-    <title>Dynamic Weird Machine Programming</title>
-    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-    <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI reports using a model it calls GPT-6 Cyber together with a technique known as dynamic weird machine programming to evaluate a vulnerability in the HTTP/2 implementation of the NGINX web server. According to the company, the work suggests that some software flaws could be exploited more dependably than earlier assessments assumed. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>The judgement bubble</title>
-    <link>https://openai.com/index/the-judgement-bubble</link>
-    <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>In an essay published by OpenAI, Hemanth Asirvatham and Elliott Mokski examine whether human judgement keeps a role once AI systems surpass people. The authors argue that the costs involved in acting on advice leave space for human decision making, even in a world with superintelligent AI. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Putting the rhythm into algorithm</title>
-    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/putting-the-rhythm-into-algorithm.html</link>
-    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/putting-the-rhythm-into-algorithm.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>ETH Zurich has published a profile of its alumna Hanna Ragnarsdóttir, who develops AI applications for Apple. According to the piece, she uses her love of dance as a means of exploring how humans interact with machines. AI-generated summary. Source: ETH Zurich.</description>
-  </item>
-  <item>
-    <title>Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors</title>
-    <link>https://arxiv.org/abs/2612.24864</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.24864</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose ExTra, which treats the gap between commanded and reached positions on a compliant arm as an implicit force signal. A lightweight residual predicted from estimated external joint torque is added to a standard VLA. On four real contact-rich tasks, they report raising pi0.5 success from 40% to 85% without force sensors. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Sentience Engineering: How to Stop Worrying About AI Consciousness</title>
-    <link>https://arxiv.org/abs/2612.25026</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.25026</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose sentience engineering, a research direction that measures and suppresses the functional properties some theories link to AI consciousness and emotion, and they build an evaluation suite for these measures. They report a method that lowers functional sentience in several open-weight models while keeping capabilities, plus a variant that shifts valenced states toward positive wellbeing. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation</title>
-    <link>https://arxiv.org/abs/2612.24939</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.24939</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce RehearseBot, a multi-agent system that rebuilds the observed scene as an isolated physics sandbox where a robot program is rehearsed and checked against a formal task specification and safety constraints before real execution. They report 75% success on long-horizon simulated tasks versus 40% for the strongest baseline, and 68.3% safe success on ManiGuard. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Measurable planning signals rarely govern action in chain-of-thought language agents</title>
-    <link>https://arxiv.org/abs/2612.24075</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.24075</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>Testing four open-weights language models on a drifting two-step decision task, the authors fit a dynamic hidden Markov model to actions and find that chain-of-thought mainly strengthens learning from recent outcomes rather than planning. They also report that hidden-layer planning signals emerge under chain-of-thought but do not track behavioral control across architectures. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real</title>
-    <link>https://arxiv.org/abs/2612.23888</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.23888</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present INVAR, a self-supervised visual encoder that distills many simulation randomizations into an appearance-invariant representation, trained without real images. Policies trained on nominal simulation with the frozen encoder transfer zero-shot to real robots, and they report roughly double the success of pretrained encoders with standard domain randomization in dexterous and gripper manipulation. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>The Case for Machine Cognition</title>
-    <link>https://arxiv.org/abs/2612.25135</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.25135</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors argue for establishing machine cognition, the study of whatever cognitive processes underlie the behavior of learnt systems, as a branch of cognitive science alongside human and animal cognition. They contend that traits such as copying, resetting and inspection call for methods that neither assume nor exclude human-like processes, and propose a shared scope and principles. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>A trainable world-model environment platform for embodied animal simulation</title>
-    <link>https://arxiv.org/abs/2612.23869</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.23869</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present a trainable world-model platform that replaces prewritten environmental and sensory physics in six worm, fly and fish simulators while keeping their neural circuits and controllers fixed. They report simulations that match recorded animals more closely than the original simulators, and a contact operator that transfers zero-shot between fly body models. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Measuring AI Abilities to Conceal and Detect Off Task Actions</title>
-    <link>https://arxiv.org/abs/2612.25063</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.25063</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors tested 13 agent models and 27 monitor models on 491 paired main and side tasks, fitting a statistical model that relates hidden side task skill and detection skill to monitor AUROC. They report that both abilities track general capability and rise roughly linearly over time, with the monitor frontier keeping pace with agents in most bootstrap samples. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics</title>
-    <link>https://arxiv.org/abs/2612.25066</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.25066</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors argue that raw pass rates from LLM judges are biased and carry confidence intervals that ignore judge misclassification, making them unreliable for assurance claims. Applying a known correction, they show a worked example crossing a deployment threshold and report that a JailbreakBench attack success rate for GPT-4 drops from 34.0% to 27.0%. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>A Hugging Face post describes Ash, a setup that drives a physical robot arm from a Jetson device with 8 GB of memory. According to the post, the skills used to control the arm were learned in simulation and then run on the real hardware. AI-generated summary. Source: Hugging Face.</description>
-  </item>
-  <item>
-    <title>How Gemini 4 is helping scientists accelerate their research</title>
-    <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-    <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Google DeepMind describes how scientists are using its Gemini 4 model in their work. The organisation says the model is helping researchers move their research forward more quickly. Only the title of the post is available here, so the specific research uses it covers are not given. AI-generated summary. Source: Google DeepMind.</description>
-  </item>
-  <item>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>A Hugging Face post presents a Tabular Language Prediction Model developed by NVIDIA and Kumo-Labs. According to the post, the model is designed to bring in-context learning over tabular data to large language models, extending that kind of learning from tables to language model settings. AI-generated summary. Source: Hugging Face.</description>
   </item>
 </channel>
 </rss>
