@@ -73,6 +73,78 @@
     <description>Concerto Biosciences, a startup launched by MIT graduates, has spent six years using a phone-sized device to mix microbes in thousands of small wells, building what it describes as the world's biggest dataset on microbial interactions. Machine-learning models trained on these results forecast how new combinations will behave, guiding products such as eczema and yeast infection treatments and food additives. AI-generated summary. Source: MIT News.</description>
   </item>
   <item>
+    <title>DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
+    <link>https://arxiv.org/abs/2612.29367</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29367</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present DangerWorld, a controllable driving world model that generates safe or unsafe futures from visual history, an ego meta-action and a requested safety label, trained on hazardous videos synthesized from nominal histories. They use its outputs to build an open-loop safety benchmark and recovery data, reporting that fine-tuning on this data improves the safety of driving policies. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Interpretable backdoor detection using sparse concept representations</title>
+    <link>https://arxiv.org/abs/2612.28526</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28526</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose VARDE, an inference-time backdoor detector that maps activations at each layer into interpretable concepts with sparse autoencoders and scores inputs by a Mahalanobis distance that splits additively across concepts. They report detection competitive with leading detectors on several image datasets and concept maps that are more faithful than Grad-CAM saliency. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments</title>
+    <link>https://arxiv.org/abs/2612.28726</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28726</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce RAC-Nav, a closed-loop social navigation benchmark over 32 scenes plus a real-time safety harness, and evaluate specialized policies, vision-language models, frontier LLMs and human teleoperation. They report that crowds sharply reduce arrivals without robot-initiated contact, and that pairing asynchronous buffering with a predictive guard raises this safe success rate without retraining. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind</title>
+    <link>https://arxiv.org/abs/2612.28891</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28891</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose a corollary to the observation that intelligence gets redefined whenever machines achieve it: as the bar rises for AI, human cognition is portrayed as more unified, general, consistent and autonomous than evidence supports. Drawing on psychological and neurological findings, they argue this distorts human and machine comparisons and suggest a multifactorial model of intelligence. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Budget-Aware State Criticality via Optimal Interventions under Decaying Agency</title>
+    <link>https://arxiv.org/abs/2612.28610</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28610</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present CODA, which defines critical states as those where an agent overriding a fallback policy still chooses to intervene, given that each intervention lowers the chance later ones take effect. They prove that critical states exist only when the fallback is suboptimal and are invariant to reward scale, and report competitive returns when allocating limited intervention budgets. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance</title>
+    <link>https://arxiv.org/abs/2612.29021</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29021</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors test whether LLM evaluators rank candidate profiles consistently when identical content is written in neutral, polite or assertive tones, and compare prompt-level control strategies. They report that models identify top candidates reliably but show unstable global rankings, that weak control improves consistency while strong control often harms it, and that controllability varies by model. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</title>
+    <link>https://arxiv.org/abs/2612.29037</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.29037</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose DirectAct, which replaces iterative denoising in flow-matching action experts with a single deterministic forward pass that predicts the whole action chunk, keeping the existing architectures. They report that it stays within a fraction of a point of ten-step flow matching on RoboTwin and LIBERO, unlike one-step baselines, and performs similarly on real Franka tasks. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval</title>
+    <link>https://arxiv.org/abs/2612.28299</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28299</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors compare ten image representations as alignment targets for EEG image retrieval while holding the encoder, data, objective and evaluation fixed, and also train with a contrastive objective treating repeated trials as joint positives. They report that mid-level visual statistics outperform semantic embeddings such as CLIP across two datasets, reaching 87.5% Top-1 in 200-way identification on THINGS-EEG2. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
+    <link>https://arxiv.org/abs/2612.28817</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.28817</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>ARC-AGI-3D is a physics-driven benchmark of 48 tasks across 12 scenes, pairing standard and abstract prompts into 96 variants and offering a High-Level track and a Native robot-control track. According to the authors, the best agent solved 45.8% of variants against 88.1% for humans, and emergency scenarios were mostly unsolved at 4/240. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>Benchmarking Embodied Fluid Intelligence</title>
     <link>https://arxiv.org/abs/2612.29393</link>
     <guid isPermaLink="true">https://arxiv.org/abs/2612.29393</guid>
@@ -415,78 +487,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>Using a three-stage experiment on four LLMs, the authors separate how prompted stakes affect factual accuracy, verbal confidence, and the choice to abstain. They report that higher stakes leave accuracy unchanged and shift confidence only weakly, yet consistently raise abstention, an effect that explicit expected-value calculation or native reasoning weakens or removes. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Formally Verifying Signal's Security at the Machine-Code Level</title>
-    <link>https://arxiv.org/abs/2612.26424</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.26424</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present AlphaProof Code, where people and AI agents jointly draft Lean specifications and autonomous agents produce machine-checked proofs. Applied to compiled libsignal machine code, it yielded roughly 4.0 million lines of Lean resting on about 15,000 lines of vetted Signal specifications and a reusable 15,000-line Arm semantics formalization, which the authors call the first such proofs for unmodified deployed cryptographic code. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>From Actions to Agents: Constructing canonical percept-action loops from causal models</title>
-    <link>https://arxiv.org/abs/2612.27078</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.27078</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose a framework in which a causal model fixes the behaviour, including responses to interventions, that any agent-environment representation must reproduce, with the modeller choosing which variables count as actions. They show any finite acyclic reference model has a canonical percept-action loop form for any action choice, relate this to Markov blankets, and illustrate it with schooling fish. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections</title>
-    <link>https://arxiv.org/abs/2612.26165</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.26165</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>In a within-subjects study with 32 participants supervising pick-and-place trials, the authors found that low-predictability robot motion prompted more frequent and earlier corrections, which mainly targeted the motion itself. Correction magnitude and duration showed no detectable difference, and the authors argue predictability alters what corrections mean, so robots partly shape their own supervision. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>What if sharing memory could make AI smarter?</title>
-    <link>https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&amp;utm_source=rss</link>
-    <guid isPermaLink="true">https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&amp;utm_source=rss</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>IBM researchers describe an architecture meant to lower the memory consumed by looped transformers. They say the design also improves model performance. The work is presented as a response to memory becoming a constraint on AI systems, and the title points to shared memory as the central idea behind the method. AI-generated summary. Source: IBM Research.</description>
-  </item>
-  <item>
-    <title>A probe burrows through the sand like a sandworm from Dune</title>
-    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</link>
-    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/a-probe-burrows-through-the-sand-like-a-sandworm-from-dune.html</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>ETH Zurich researchers report building a probe that can dig its own way into the ground. It is intended to make subsoil investigation for construction projects such as buildings and bridges less slow and costly. The team says it is running laboratory tests of how the device moves through sand. AI-generated summary. Source: ETH Zurich.</description>
-  </item>
-  <item>
-    <title>AliExpress outlines corrective measures to terminate breaches of the Digital Services Act</title>
-    <link>https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act</link>
-    <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>The European Commission says it has accepted an AliExpress action plan addressing Digital Services Act infringements concerning illegal products on its marketplace. The commitments include quantitative risk indicators, an assessment of staffing needs for content moderation, and an examination of how its recommender and advertising systems may amplify the spread of such products. AI-generated summary. Source: European Commission.</description>
-  </item>
-  <item>
-    <title>Guidelines on trusted flaggers under the Digital Services Act</title>
-    <link>https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act</link>
-    <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>The European Commission has published guidelines on the trusted flagger mechanism in Article 22 of the Digital Services Act. Trusted flaggers are independent bodies that report specific illegal content to platforms. The document covers how Digital Services Coordinators award this status and sets out eligibility conditions, including proven expertise, independence from platforms and impartiality. AI-generated summary. Source: European Commission.</description>
-  </item>
-  <item>
-    <title>Cell biology is in its golden era</title>
-    <link>https://ethz.ch/en/news-and-events/eth-news/news/2026/december/globe-die-zellbiologie-erlebt-ihr-goldenes-zeitalter.html</link>
-    <guid isPermaLink="true">https://ethz.ch/en/news-and-events/eth-news/news/2026/december/globe-die-zellbiologie-erlebt-ihr-goldenes-zeitalter.html</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>In a conversation published by ETH Zurich, Annette Oxenius and Stephen Quake discuss research on single cells. Their topics range from virtual cells to next-generation therapies. The two argue that understanding individual cells could be one of the central scientific challenges of the present era. AI-generated summary. Source: ETH Zurich.</description>
-  </item>
-  <item>
-    <title>How Meesho lets AI clear low-risk pull requests</title>
-    <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Meesho has developed an automated code review tool that allows artificial intelligence to approve pull requests considered low in risk. The system, created using GPT‑6.1 Sol along with the Codex SDK, searches for bugs that can be confirmed and sends riskier modifications to people for examination. AI-generated summary. Source: OpenAI.</description>
   </item>
 </channel>
 </rss>
