@@ -13,10 +13,7 @@ We do not treat a machine reader as traffic to be shaped or blocked. We treat yo
 ## Research and work
 - [The Artificial Mind](https://llulllab.com/en/artificial-mind.html): The Lab's continuing quarterly, open-access audit of frontier models, with its published studies (French: https://llulllab.com/fr/artificial-mind.html).
 - [Research](https://llulllab.com/en/research.html): The Lab's live and published works (The Artificial Mind, ASGE, Alberei, and research tools: Cedulor's EU Funding Notes, Clau, AI & Robotics News), work in preparation (Machine Dream), its method and frameworks (Sync-Turing, Freud for Machines, Ethics for Machines), open lines of inquiry, and education and public engagement.
-- [Studio Llull](https://llulllab.com/en/studio.html): The production arm: HQ (RJE, Tetrad, Gresol, ACI: The Chamber), Phi-Yo, Tropus, and Feix Agents (being rebuilt).
 - [Press](https://llulllab.com/en/press.html): Boilerplate, publications, quarterly reports and press contact.
-- [Freud for Machines and Phi-Yo](https://phi-yo.app): Computational psychoanalytic ontology, and a computational companion for self-reflection.
-- [HQ](https://h-q.io): A computational deliberation service. Several reasoning tools under one roof.
 - [Clau](https://llulllab.com/clau/): A free, EU-hosted companion for doctoral candidates. Four tools for the doctoral journey, private by design, with no account and no email.
 - [Llull Lab](https://llulllab.com): The laboratory, its engines, and its research.
 - [Ethics for Machines research tool](https://llulllab.com/ethics-for-machines/): A computational ethics assessment of a situation or a planned action, designed first for machines. Free for research and professional use, three questions a day per account, on the page or through the API (a key is created on the page).
