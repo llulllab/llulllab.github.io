@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://llulllab.com/ai-robotics/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -279,6 +279,12 @@
   <url>
     <loc>https://llulllab.com/ai-robotics/weekly/2026-W51/</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://llulllab.com/ai-robotics/weekly/2026-W52/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
