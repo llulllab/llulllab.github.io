@@ -9,6 +9,78 @@
   <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Nerve implant restores bladder and bowel control in animals with spinal injury</title>
+    <link>https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury</link>
+    <guid isPermaLink="true">https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>Scientists from the University of Cambridge and Houston Methodist built a bendable electronic cuff with 32 electrodes that encircles the pudendal nerve, and in rats it distinguished bladder, rectal and skin signals and prompted urination once the bladder filled. Writing in Science, the team says such an implant might eventually help paralysed people manage these functions, pending safety checks and clinical trials. AI-generated summary. Source: University of Cambridge.</description>
+  </item>
+  <item>
+    <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+    <link>https://arxiv.org/abs/2612.41454</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.41454</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build a controlled comparison between a vision-language-action policy and a world action model that share an identical action expert, training data and schedule. They report that the video-pretrained model wins most of 114 simulated tasks, holds a larger lead under perturbations and distractors, and gains more from additional demonstrations. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?</title>
+    <link>https://arxiv.org/abs/2612.40861</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40861</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce OphENV, an environment that links expert-reviewed eye clinic cases to real diagnostic tools that can fail silently, and they pair each tool episode with a no-tool episode. Across nine vision-language agents, they report no reliable accuracy gain from tools and only rare recovery when a tool returns plausible but wrong output. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</title>
+    <link>https://arxiv.org/abs/2612.41276</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.41276</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors study how small human audit budgets for language model agents get spread across kinds of instruction violations, using 10,800 labeled decisions. They report that ranking actions by monitor suspicion can systematically neglect whole violation types while aggregate recall hides this, and they evaluate remedies that trade overall recall against worst-type recall. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</title>
+    <link>https://arxiv.org/abs/2612.40629</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40629</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors argue that agent memory should supply information but never grant authority over tool arguments, and they define a failure they call authorization amplification arising from memory summarization and merging. Their control plane, ATLAS-Scope, converts authenticated delegations into argument-level receipts, and they report very low unauthorized call rates against several memory poisoning attacks. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>When Should Robot-Use Agents Forget?</title>
+    <link>https://arxiv.org/abs/2612.41181</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.41181</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Using grasp slips as a testbed, the authors compare robot agents that keep or clear dialogue history from identical physical states. They report that clearing helps substantially after slips but hurts when grasps hold, and their Anchor Preemption method, which halts motion and clears stale dialogue via frozen vision, raises closed-loop success on slip episodes. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents</title>
+    <link>https://arxiv.org/abs/2612.40874</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40874</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors explore agents that operate laboratory instrument software from outside through an IP-KVM device, watching video output and sending keyboard and mouse events without installing anything. On 459 basic tasks across three microscopy and measurement applications, they report high success for a strong model and identify safety and complex tasks as open problems. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs</title>
+    <link>https://arxiv.org/abs/2612.40806</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40806</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors fit a computational choice model to ten language models on bandit tasks with human reference data and find the models far more value-sensitive and less exploratory than people, especially in thinking mode. They trace this to a shortcut from value comparison to action and report that prompts eliciting metacognitive monitoring reshape exploration. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
+    <link>https://arxiv.org/abs/2612.40532</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40532</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>WEDex is a real-world benchmark where seven frontier models, using a shared harness of camera images, text state, and tool calls, operate a robot with two five-fingered hands across 33 tasks and 4,305 trials. The authors report the top model, GPT-6.3 Astra, succeeded 45.2% of the time while the lowest performer reached 4.8%, with results inconsistent across repeated attempts. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>AI and beyond: our top 10 stories of 2026</title>
     <link>https://actu.epfl.ch/news/ai-and-beyond-our-top-10-stories-of-2026</link>
     <guid isPermaLink="true">https://actu.epfl.ch/news/ai-and-beyond-our-top-10-stories-of-2026</guid>
@@ -415,78 +487,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>Using learning theory, the authors analyze how teams of AI agents that learn from one another's actions can drift toward misalignment. They identify seemingly benign conditions under which a small initial misalignment spreads until almost any action, including unsafe ones, is treated as acceptable, and they present this as motivation for scalable oversight. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models</title>
-    <link>https://arxiv.org/abs/2612.30380</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.30380</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors examine compositional generalization in vision-language-action models across four increasingly strict levels, from single low-level skills to unseen multi-step plans. They report reliance on visual shortcuts and near-total failure to recombine skills into unseen tasks. They trace this to skill timing errors and limited pretraining coverage, and show that boundary supervision and hierarchical execution reduce it. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Scalable Search Heuristics for Inoculation Prompting</title>
-    <link>https://arxiv.org/abs/2612.30148</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.30148</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose Latent Preference Shift, a heuristic that ranks candidate inoculation prompts by comparing base-model log-probabilities of undesired and desired responses, so that each candidate does not need its own fine-tuning run. They report that it correlates more strongly with post-fine-tuning effectiveness than behavioral elicitation rate, especially in sycophancy and reward-hacking settings. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>A mazing swarm transports a payload to target using embodied and decentralized interactions</title>
-    <link>https://arxiv.org/abs/2612.30835</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.30835</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose a decentralized robot swarm that carries a payload through a maze. It combines mechanical interactions built into the robots' bodies with a minimal relay protocol between neighbors. Using physical robots and simulations, they report cooperative transport without payload sensing or central coordination, and describe the protocol as scalable and adaptive to changing environments. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning</title>
-    <link>https://arxiv.org/abs/2612.31018</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.31018</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>Drawing on Kahneman's distinction between automatic and deliberative reasoning, the authors argue that moral coordination between agents requires Theory of Mind over beliefs, desires and intentions. They propose that systems lacking verifiable Theory of Mind are incomplete for this form of moral reasoning, and that this gap is measurable for belief and conditionally for desire. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>How we built Intelligent UI in ChatGPT</title>
-    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-    <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI describes the engineering behind Intelligent UI in ChatGPT. According to the post, the feature rests on a new format for model responses, a compiler that runs on the server, a runtime on the client side, and renderers built natively for each platform where the interface appears. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-    <link>https://openai.com/index/human-oversight-of-ai-research</link>
-    <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>OpenAI describes an effort to measure how much human oversight remains when its Codex agent helps carry out AI research. The company says it records the choices the agent makes while designing experiments and checks how frequently researchers are able to recognise those choices. AI-generated summary. Source: OpenAI.</description>
-  </item>
-  <item>
-    <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
-    <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
-    <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Google Research has published a post arguing that a European rule requiring search data to be shared would place the privacy of users at risk. The piece sets out the company's position on the mandate and its concerns about how such data sharing could affect people who use search. AI-generated summary. Source: Google Research.</description>
-  </item>
-  <item>
-    <title>Finding communities in a token graph speeds up long-context LLM inference</title>
-    <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
-    <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Amazon researchers describe CommunityKV, a sparse attention method presented at NeurIPS that needs no retraining. It groups tokens that attend to each other into communities and, at each generation step, reads only the most relevant groups from the key-value cache. The team reports up to 71% higher end-to-end throughput than dense attention and matching accuracy on LongBench v2. AI-generated summary. Source: Amazon Science.</description>
-  </item>
-  <item>
-    <title>Mathematical proof discovery with Gemini</title>
-    <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-    <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Google Research has posted an account of work that uses its Gemini models to search for and discover mathematical proofs. The post appears in the company's algorithms and theory category and concerns applying a large language model to the task of finding proofs in mathematics. AI-generated summary. Source: Google Research.</description>
   </item>
 </channel>
 </rss>
