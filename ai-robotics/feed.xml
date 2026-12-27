@@ -9,6 +9,46 @@
   <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Improving Attacks on Agents with Adversarial Decision Support</title>
+    <link>https://arxiv.org/abs/2612.40277</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40277</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose a harness in which attacking LLM agents build prompt injections through a sequence of decisions over fixed sets of adversarial tools, guided by trainable critics. They report that it raises GPT-4o attack success against large target models from under 30% to over 95% in AgentDojo and MCPTox, with trained critics transferring to other attackers and targets. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions</title>
+    <link>https://arxiv.org/abs/2612.40520</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40520</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors train a teacher inverse dynamics model on robot data to pseudo-label human videos, then co-train a student model on robot actions together with these pseudo-actions. They report predictions closer to tracked ground truth than robot-only and latent-action baselines, and a bimanual policy trained only on labeled human video that approaches one fine-tuned on robot demonstrations. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>How Visual Encoder Features Shape Interpretations of Ambiguous Figures</title>
+    <link>https://arxiv.org/abs/2612.40730</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40730</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors apply layerwise sparse autoencoders to the visual encoders of nine vision-language model configurations to trace features linked to competing readings of ambiguous figures across 13 stimulus families. They report that features for both readings coexist before visual readout, with coactivation often emerging in middle layers, and that steering or ablating top features shifts responses in the expected directions. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots</title>
+    <link>https://arxiv.org/abs/2612.41439</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.41439</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors release a real-world benchmark covering two rooms over 180 ordered sessions with 362 tracked objects, multimodal sensing and event annotations that explain object changes, along with five tasks on building and using place histories. They report that time aids prediction within routines, whereas event context matters when timestamps and events no longer correspond. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation</title>
+    <link>https://arxiv.org/abs/2612.40769</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.40769</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Studying an LLM system that supports early product innovation through logs, audits of two reports, and fault injection, the authors found that passing every automated gate did not guarantee sound conclusions. Deployed gates detected 629 of 691 injected structural or existence faults but just 3 of 2,862 semantic ones, and an audit confirmed 46 errors, 17 serious, in reports that had passed. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</title>
     <link>https://arxiv.org/abs/2612.41434</link>
     <guid isPermaLink="true">https://arxiv.org/abs/2612.41434</guid>
@@ -447,46 +487,6 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors examine how language models represent conventionally ordered categories such as noble ranks and report an ordinal direction in the residual stream recoverable from the two endpoint categories alone. They find that swapping coordinates along this single direction flips roughly a third of correct comparisons, and they relate it to a trained causal direction plus the answer-logit gradient. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation</title>
-    <link>https://arxiv.org/abs/2612.35137</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.35137</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce SafeRobo, a real-world manipulation dataset of 500 hours and 38,148 trajectories on four robot platforms, covering human hand interference and obstacle avoidance with stopping, adjustment and resumption behaviors. They report that continued pretraining of embodied foundation models on it improves safety responses, recovery and task performance in real-robot tests. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor</title>
-    <link>https://arxiv.org/abs/2612.34519</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.34519</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose comparing each visuomotor policy with a blind twin trained and evaluated identically but with camera images zeroed. On LIBERO they report that blind policies already solve a large share of episodes and that sighted policies often fall below this floor under lighting and background changes, so they recommend reporting a blind baseline in robustness evaluations. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Reading Other Agents through a Self-Learned Forward Model: A Minimal Case of Submentalizing</title>
-    <link>https://arxiv.org/abs/2612.34864</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.34864</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors train transformers in a toy world on outcomes of one agent's interventions, with or without its actions, then test inference of a second agent's hidden goal. They report that the action-conditioned model locates the goal using far less data than a model trained by observing the other agent, a result they frame as minimal submentalizing. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Measuring progress in embodied AI for autonomous scientific experimentation</title>
-    <link>https://arxiv.org/abs/2612.35038</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.35038</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce LabAtlas, a benchmark of 45 simulated physics-grounded experiments across eight disciplines that tests whether embodied agents can run a protocol and gather the evidence its scientific question needs. Evaluating eight coding agents, they report that the best completes 26 protocols and that many trials handling apparatus correctly still miss required observations. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Beyond solution scores: formally verified mathematics from records of unsuccessful AI searches</title>
-    <link>https://arxiv.org/abs/2612.35106</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.35106</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors review records of failed AI searches on preregistered problems and of attempts an independent benchmark marked unsolved, completing arguments where needed to obtain machine-verified results. They report new bounds and formulae, including an improved lower bound for the quantitative Steinitz problem and an upper bound of optimal order for a quantitative Helly volume problem. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
