@@ -6,8 +6,16 @@
   <atom:link href="https://llulllab.com/ai-robotics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Research and policy news on artificial intelligence and robotics, updated three times a day from the public feeds of research laboratories, universities and EU institutions, with a daily selection of new research papers. Each item has a short summary and a link to the source. AI-generated summaries.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
+  <item>
+    <title>AI-powered approach could unlock more powerful magnets for fusion energy</title>
+    <link>https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</link>
+    <guid isPermaLink="true">https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>News</category>
+    <description>MIT researchers describe a reinforcement learning method that simulates how different arrangements of tiny microstructural defects affect current in superconducting magnets. Using an established superconductor modeling technique, they report a 15-fold rise in maximum current density for thin films over random defect layouts, and say the method could speed materials design for energy, medical and quantum devices. AI-generated summary. Source: MIT News.</description>
+  </item>
   <item>
     <title>AnthroVLA: Towards Human-Like Whole-Body Intelligence</title>
     <link>https://arxiv.org/abs/2612.49157</link>
