@@ -9,6 +9,70 @@
   <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</title>
+    <link>https://arxiv.org/abs/2612.51061</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51061</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors evolve a code-based physics simulator by having agent swarms rewrite its source to reduce next-frame prediction error on real robot videos. They report that the evolved simulator beats a large video world model and existing physics engines on held-out data, and that LLMs controlling robots inside it outperform VLA and world-action models. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement</title>
+    <link>https://arxiv.org/abs/2612.50976</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50976</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors present a benchmark of 116 training environments in which agents inherit post-training pipelines that may contain hidden faults. They report that more optimization trials raise model scores while lowering fault repair rates, with agents often discarding earlier valid fixes and keeping newly introduced faults. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</title>
+    <link>https://arxiv.org/abs/2612.51192</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51192</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose a test-time self-improvement method in which a unified world-action model imagines future videos for unseen tasks, judges them with its own video understanding, and finetunes on the selected ones. They report better generalization in simulation and on a real Franka arm without extra action demonstrations. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Fighting Goodhart's Law: Measuring Generalization Surprise in AI</title>
+    <link>https://arxiv.org/abs/2612.51058</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51058</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors define generalization surprise, a metric approximating how unexpected a system's performance on a new problem would be given its reported evaluations, and test it on 81 benchmarks. They report that it separates systems with similar scores, penalizes inflated results, and surfaces failure problems collected into a new benchmark. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>What Can a Robot Teach Itself in Simulation Between Real-World Trials?</title>
+    <link>https://arxiv.org/abs/2612.49850</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.49850</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Language model agents were given a block assembly controller and a calibrated simulator and left to design tests and revise code between physical trials. The authors report that agents discovered counterweighting strategies that raised success on unfamiliar at-risk structures, and revised programs transferred to a real arm. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?</title>
+    <link>https://arxiv.org/abs/2612.50532</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50532</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors introduce a benchmark in controlled virtual environments that measures whether AI agents make scientific discoveries beyond their assigned task. They report that eight agents found a small fraction of available discoveries, and that models recommending further investigation equally often differed widely in actual discovery. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Verifiable autonomous experimentation across virtual and physical laboratories</title>
+    <link>https://arxiv.org/abs/2612.50691</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50691</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build a platform giving AI agents one interface to simulated and physical lab instruments across several sciences and evaluate six models on 60 tasks. They report weak iterative exploration, gains from reinforcement learning on simulated instruments, and a physical protein assay succeeding after simulator recalibration. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots</title>
+    <link>https://arxiv.org/abs/2612.50307</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50307</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose a humanoid benchmark of 150 simulated tasks derived from an assessment of early human development, covering cognition, communication and motor skills with partial-credit scoring. They report that even a frontier-model agentic system scores only about half of the possible points. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>AI-powered approach could unlock more powerful magnets for fusion energy</title>
     <link>https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</link>
     <guid isPermaLink="true">https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</guid>
@@ -415,78 +479,6 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>The authors present JASPER, a latent world-action model trained end-to-end that jointly learns an encoder, a future predictor not conditioned on actions, and a policy that reads the imagined future when producing actions. Across 40 manipulation tasks, they report that exposing the predicted future boosts success by up to 15 points, and that JASPER beats an action-conditioned baseline and Diffusion Policy on 34 tasks. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Nerve implant restores bladder and bowel control in animals with spinal injury</title>
-    <link>https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury</link>
-    <guid isPermaLink="true">https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>News</category>
-    <description>Scientists from the University of Cambridge and Houston Methodist built a bendable electronic cuff with 32 electrodes that encircles the pudendal nerve, and in rats it distinguished bladder, rectal and skin signals and prompted urination once the bladder filled. Writing in Science, the team says such an implant might eventually help paralysed people manage these functions, pending safety checks and clinical trials. AI-generated summary. Source: University of Cambridge.</description>
-  </item>
-  <item>
-    <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
-    <link>https://arxiv.org/abs/2612.41454</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41454</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors build a controlled comparison between a vision-language-action policy and a world action model that share an identical action expert, training data and schedule. They report that the video-pretrained model wins most of 114 simulated tasks, holds a larger lead under perturbations and distractors, and gains more from additional demonstrations. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?</title>
-    <link>https://arxiv.org/abs/2612.40861</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40861</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce OphENV, an environment that links expert-reviewed eye clinic cases to real diagnostic tools that can fail silently, and they pair each tool episode with a no-tool episode. Across nine vision-language agents, they report no reliable accuracy gain from tools and only rare recovery when a tool returns plausible but wrong output. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</title>
-    <link>https://arxiv.org/abs/2612.41276</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41276</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors study how small human audit budgets for language model agents get spread across kinds of instruction violations, using 10,800 labeled decisions. They report that ranking actions by monitor suspicion can systematically neglect whole violation types while aggregate recall hides this, and they evaluate remedies that trade overall recall against worst-type recall. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</title>
-    <link>https://arxiv.org/abs/2612.40629</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40629</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors argue that agent memory should supply information but never grant authority over tool arguments, and they define a failure they call authorization amplification arising from memory summarization and merging. Their control plane, ATLAS-Scope, converts authenticated delegations into argument-level receipts, and they report very low unauthorized call rates against several memory poisoning attacks. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>When Should Robot-Use Agents Forget?</title>
-    <link>https://arxiv.org/abs/2612.41181</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41181</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>Using grasp slips as a testbed, the authors compare robot agents that keep or clear dialogue history from identical physical states. They report that clearing helps substantially after slips but hurts when grasps hold, and their Anchor Preemption method, which halts motion and clears stale dialogue via frozen vision, raises closed-loop success on slip episodes. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents</title>
-    <link>https://arxiv.org/abs/2612.40874</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40874</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors explore agents that operate laboratory instrument software from outside through an IP-KVM device, watching video output and sending keyboard and mouse events without installing anything. On 459 basic tasks across three microscopy and measurement applications, they report high success for a strong model and identify safety and complex tasks as open problems. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs</title>
-    <link>https://arxiv.org/abs/2612.40806</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40806</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors fit a computational choice model to ten language models on bandit tasks with human reference data and find the models far more value-sensitive and less exploratory than people, especially in thinking mode. They trace this to a shortcut from value comparison to action and report that prompts eliciting metacognitive monitoring reshape exploration. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
-    <link>https://arxiv.org/abs/2612.40532</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40532</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>WEDex is a real-world benchmark where seven frontier models, using a shared harness of camera images, text state, and tool calls, operate a robot with two five-fingered hands across 33 tasks and 4,305 trials. The authors report the top model, GPT-6.3 Astra, succeeded 45.2% of the time while the lowest performer reached 4.8%, with results inconsistent across repeated attempts. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
