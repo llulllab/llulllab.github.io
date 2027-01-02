@@ -9,6 +9,62 @@
   <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
+    <title>Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</title>
+    <link>https://arxiv.org/abs/2612.51184</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51184</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors test whether one sentence telling an LLM scorer that the evaluated model once gave it a low or high rating changes its judgments of fixed responses. They report that scores move in the implied direction on most matched tasks, that rationales almost never mention the prior rating, and that interventions implicate representations near layer 24 in Llama-3.1-8B. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens</title>
+    <link>https://arxiv.org/abs/2612.51037</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51037</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors probe how the Cosmos 3 world action policy uses language instructions by pairing attention measurements with layer-wise masking interventions on RoboLab tasks. They report that averaged attention is a poor guide to instruction use, and that the instruction shapes actions mainly through video tokens in middle layers, a pattern they also find in two other models. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks</title>
+    <link>https://arxiv.org/abs/2612.50941</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50941</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors build Verifier², an audit agent whose flagged grading flaws are upheld or rejected by a second model, and calibrate it against previously documented flaws. Applied to 15 widely cited agent benchmarks, they report that between 17% and 96% of tasks carry an upheld serious flaw, while dropping flagged tasks seldom reorders models more than random removal. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</title>
+    <link>https://arxiv.org/abs/2612.51119</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.51119</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors propose RoboITT, a post-training method for vision-language-action policies that replays failed trials and inserts takeovers either before the first error, to teach prevention, or at error onset, to teach recovery. They report that two rounds raise π0.5 success on 50 RoboTwin 2.0 tasks and lift average success on five physical tasks from 14% to 84%. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models</title>
+    <link>https://arxiv.org/abs/2612.50692</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50692</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors let a coding agent optimize a readable grasp program, with no neural network, that fits superquadric parts to point clouds and ranks antipodal grasps on them. They report that this program, GraspProg, matches or exceeds the learned GraspGen model on several benchmarks, including 58.0% versus 53.4% success in cluttered fetching, and performs on par on a real robot. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>Language model personas express traits despite attenuated person-situation dynamics</title>
+    <link>https://arxiv.org/abs/2612.50055</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.50055</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>Researchers compared 600 identity-based personas from each of 11 language model variants against 622 humans across 62 matched situations, finding that personas show recognisable trait differences but occupy a narrower, more socially desirable range of states with weaker person-specific reactivity to situations. The authors conclude that consistent personality expression does not guarantee faithful reproduction of human person-situation dynamics, limiting personas as proxies. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
+    <title>RoGE: Benchmarking Robot Adaptation in a Changing World</title>
+    <link>https://arxiv.org/abs/2612.49708</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.49708</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>RoGE is a benchmark that tests how robots adapt when user goals are revised and environmental conditions shift mid-task, by pairing original and updated goals with varied environments starting from a shared execution prefix. The authors report that leading vision-language-action and world-action models have trouble following revised instructions and degrade further when environment changes undo earlier successes, while an agentic system looks promising but costly. AI-generated summary. Source: arXiv.</description>
+  </item>
+  <item>
     <title>Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</title>
     <link>https://arxiv.org/abs/2612.51061</link>
     <guid isPermaLink="true">https://arxiv.org/abs/2612.51061</guid>
@@ -79,6 +135,14 @@
     <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     <category>News</category>
     <description>MIT researchers describe a reinforcement learning method that simulates how different arrangements of tiny microstructural defects affect current in superconducting magnets. Using an established superconductor modeling technique, they report a 15-fold rise in maximum current density for thin films over random defect layouts, and say the method could speed materials design for energy, medical and quantum devices. AI-generated summary. Source: MIT News.</description>
+  </item>
+  <item>
+    <title>How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks</title>
+    <link>https://arxiv.org/abs/2612.49496</link>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.49496</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Research paper</category>
+    <description>The authors assess how faithfully LLMs build agent evaluation environments by treating maintained benchmark versions as references and counting verdict differences as drift. With eight models building 14 environments, they report that builders drift in correlated ways so majority voting gives no gain, and that solvers refining against some builds diverge from the reference while reporting success. AI-generated summary. Source: arXiv.</description>
   </item>
   <item>
     <title>AnthroVLA: Towards Human-Like Whole-Body Intelligence</title>
@@ -407,78 +471,6 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <category>Research paper</category>
     <description>Studying an LLM system that supports early product innovation through logs, audits of two reports, and fault injection, the authors found that passing every automated gate did not guarantee sound conclusions. Deployed gates detected 629 of 691 injected structural or existence faults but just 3 of 2,862 semantic ones, and an audit confirmed 46 errors, 17 serious, in reports that had passed. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</title>
-    <link>https://arxiv.org/abs/2612.41434</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41434</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present ProDigi, an agentic policy that first writes and tests its own perception, planning and grasping code, then plans motion for all 57 joints of a bimanual dexterous robot. They report solving 110 of 120 simulated RoboLab-Dex tasks and succeeding zero-shot in 12 of 15 physical trials. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Are Images Necessary for Visual Safety Alignment?</title>
-    <link>https://arxiv.org/abs/2612.40825</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40825</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors argue that query format matters more than modality for safety in vision-language models. They propose Text-based Visual Safety Alignment, which trains on format-matched text data using a balanced KL objective and LoRA, and they evaluate it across three model families and four visual benchmarks without using safety images. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</title>
-    <link>https://arxiv.org/abs/2612.41209</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41209</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce AWKN-Mark, a simulation benchmark for humanoid loco-manipulation with 18 tasks split into 62 scored stages, plus 1,800 teleoperated demonstrations. They report that stage scores separate methods that have identical task success, and that a calibrated simulator preserved the real-world ranking of two policies on all four tasks tested. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models</title>
-    <link>https://arxiv.org/abs/2612.40976</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40976</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce η0, a 27B agentic model that operates simulated and real robots via a common interface, planning measurements and motions and adjusting after each movement. They report that fine-tuning on 2,083 LIBERO trajectories lifted RoboCasa success from 25.0% to 50.4%, and that the full model reached 81.0% on altered LIBERO-Pro tasks and completed 29 of 30 Franka trials. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents</title>
-    <link>https://arxiv.org/abs/2612.41292</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.41292</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present ClinEvolve, where a sandboxed meta-agent fixes executable clinical decision programs and revises its own repair procedure, keeping edits only when they clear preset safety checks on held-out patients. Among 2,400 patients with acute abdominal conditions, they report guideline errors fell from 32.6% to 23.3%, while dropping the safety gates gave bigger target gains but roughly twice as many newly wrong decisions. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning</title>
-    <link>https://arxiv.org/abs/2612.40394</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40394</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors propose DECANT, a defense applied during training that periodically prunes low-rank adapter entries steering activations away from the base model on neutral inputs, aiming to strip subliminally inherited traits without knowing which trait is involved. Across three model families, they report average animal trait rates dropping from 78.9% to 3.9%, against a base of 3.3%, with similar results for political traits. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements</title>
-    <link>https://arxiv.org/abs/2612.40507</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40507</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors introduce SkydivetoLab, an open platform tying each on-screen agent action to the operation it launched and the resulting robot motion or measurement, so failures can be traced beyond a task score. In their simulated study with ten screen agents, triggering the named button rather than the reported click point raised tube transfers from 10 to 17 across 18 paired trials. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>Experimental design and scoring shape model rankings across biological AI benchmarks</title>
-    <link>https://arxiv.org/abs/2612.40659</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40659</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors analyze 16 configurations of six biological AI benchmarks, with about 530 entrants and 840 tasks, and find no single top model could be identified in 12 of them. Rebuilding leaderboards under alternative experiment samples and scoring choices, they report a median of 16% of leading pairs changed order, and they recommend listing groups of plausible leaders alongside which differences are resolved. AI-generated summary. Source: arXiv.</description>
-  </item>
-  <item>
-    <title>JASPER: Joint Action-State Prediction with Embedding Regularization</title>
-    <link>https://arxiv.org/abs/2612.40588</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.40588</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Research paper</category>
-    <description>The authors present JASPER, a latent world-action model trained end-to-end that jointly learns an encoder, a future predictor not conditioned on actions, and a policy that reads the imagined future when producing actions. Across 40 manipulation tasks, they report that exposing the predicted future boosts success by up to 15 points, and that JASPER beats an action-conditioned baseline and Diffusion Policy on 34 tasks. AI-generated summary. Source: arXiv.</description>
   </item>
 </channel>
 </rss>
